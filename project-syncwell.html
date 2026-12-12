@@ -1,0 +1,586 @@
+<!-- UX Case Study: Syncwell: Gamified Fitness Health app (screen) -->
+
+<!-- UX Case Study: SyncWell Health Fitness (screen) -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SyncWell: Health Fitness | Tian-Jiao Song</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="case-study.css">
+    <link rel="stylesheet" href="case-study-themes.css">
+</head>
+
+<body class="case-study theme-orange">
+
+    <header class="top-header">
+        <a href="index.html" class="logo">PORTFOLIO</a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="index.html#work" class="nav-link active">Projects</a>
+            <a href="index.html#coursework" class="nav-link">Coursework</a>
+            <a href="about.html#contact" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <main class="cs-main">
+        <article class="cs-frame">
+
+            <!-- ===== HERO ===== -->
+            <a href="index.html#work" class="cs-back">← Back to all projects</a>
+
+            <p class="cs-kicker">02 / INFO 360: Design Methods [Team 03]</p>
+            <h1 class="cs-title">SyncWell: Health Fitness</h1>
+            <p class="cs-lede">
+                Starting a fitness routine is overwhelming, and staying consistent is even harder. I designed a gamified, AI-assisted fitness app tailored for beginners and college students -replacing decision fatigue with clear, adaptive starting points.
+            </p>
+
+            <div class="cs-tags">
+                <span>UI/UX</span>
+                <span>mobile app</span>
+                <span>healthcare</span>
+                <span>Fitness</span>
+                <span>Artifical Intelligence (AI)</span>
+            </div>
+
+            <dl class="cs-facts">
+                <div><dt>Role</dt><dd>UX/UI Designer</dd></div>
+                <div><dt>Timeline</dt><dd>4 months</dd><dd>March 26'- June 26'</dd></div>
+                <div><dt>Team</dt>
+                    <dd>2 designers, 1 data science -</dd>
+                    <dd><dd>Tian-Jiao Song, Natan Tedesse, Owen Saegon</dd></dd>
+                </div>
+                <div><dt>Tools</dt><dd>Figma, Figma Make, Miro</dd></div>
+            </dl>
+
+            <figure class="cs-figure cover">
+                <div class="cs-video">
+                    <iframe
+                        src="https://www.youtube.com/embed/33R5APWT_MU?si=TitHoGYe2kgd7-a3"
+                        title="SyncWell project introduction: problem and starting point"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <figcaption>Project introduction</figcaption>
+            </figure>
+
+            <nav class="cs-jump" aria-label="On this page">
+                <a href="#overview">Overview</a>
+                <a href="#research">Research</a>
+                <a href="#observations">Observations</a>
+                <a href="#testing">Testing &amp; Evaluation</a>
+                <a href="#rationale">Design Choices | Rationale</a>
+                <a href="#navigation-flow">Navigation Flow</a>
+                <a href="#low-fidelity">Low-fidelity</a>
+                <a href="#high-fidelity">High-fidelity Prototype</a>
+                <a href="#limitations">Limitations &amp; Future Plan</a>
+                <a href="#reflection">Reflection</a>
+            </nav>
+
+            <!-- ===== OVERVIEW ===== -->
+            <section class="cs-section" id="overview">
+                <h2>Overview</h2>
+                <p class="cs-sub">The context, the problem, and the goal</p>
+
+                <div class="cs-three">
+                    <div class="cs-callout blue">
+                        <h3>The context</h3>
+                        <div>
+                            <p>College students often struggle to maintain consistent wellness habits because of demanding schedules and limited social accountability. Student wellness directly influences academic performance, mental well-being, physical health, and overall quality of life.</p>
+                            <p>Our interviews, user research, and empathy mapping activities revealed that many students understand the importance of healthy habits but struggle with follow-through, because wellness activities compete with academic, social, and personal responsibilities. Participants wanted a simpler, centralized, and more socially supported way to manage their wellness goals, with encouragement to stay consistent.</p>
+                        </div>
+                    </div>
+                    <div class="cs-callout">
+                        <h3>The problem</h3>
+                        <div>
+                            <p>Many wellness applications support only one area, such as fitness, nutrition, hydration, sleep, or mental health. These tools operate independently, so students must switch between multiple platforms to manage their overall well-being. The result is inconsistent tracking, reduced motivation, and difficulty building sustainable routines.</p>
+                            <p>Existing solutions like MyFitnessPal often overwhelm new or returning users with complex interfaces, extensive data entry, and large amounts of health information upfront. They also focus on individual tracking rather than supporting motivation through social accountability and engagement.</p>
+                        </div>
+                    </div>
+                    <div class="cs-callout purple">
+                        <h3>The goal</h3>
+                        <ul>
+                            <li>Reduce friction by bringing wellness tracking into one centralized experience.</li>
+                            <li>Give clear guidance for getting started, so new and returning users aren't overwhelmed.</li>
+                            <li>Help students stay motivated through social accountability and engagement.</li>
+                            <li>Make resources easy to find and navigate, with strategies that support habit-building.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>My contribution</h3>
+                <ul>
+                    <li>[Researched] Explored sources & references of experimental studies relevant to our problemscope. Also includes: User Storyboard, User Flow chart, User Journey Map.</li>
+                    <li>[Designed] Low-fidelity & high-fidelity alongside my teammates.</li>
+                    <li>[Tested] Tested our low-fidelity mock-up with college students in User Testing using 'Wizard of OZ' approach.</li>
+                </ul>
+
+                <h3>Credits</h3>
+                <ul>
+                    <li>🌱 <strong>Tian-Jiao Song:</strong><em> editing + final polishing + prototype mockup displays + interactive web prototype</em></li>
+                    <li>🌱 <strong>Natan Tedesse:</strong><em> sections → problem, evaluation, design rationale, references</em></li>
+                    <li>🌱 <strong>Owen Saegon:</strong><em> sections → design solutions, reflection & learning, limitations & future plan</em></li>
+                </ul>
+            </section>
+
+            <!-- ===== INTRODUCTION - PROBLEM SCOPE (BRAINSTORM) ===== -->
+            <figure class="cs-figure">
+                <img src="images/syncwell/intro-background.png" alt="Introduction Background">
+                <figcaption>Intro Background: Project planning, stakeholder identification, process brainstorming.</figcaption>
+            </figure>
+
+            <figure class="cs-figure">
+                <img src="images/syncwell/problem-scope-pyramid.png" alt="Problem-scope (narrowing)">
+                <figcaption>Problem Scope: We started with broad problem, then began process of narrowing into more refined problem, lastly, proposal.</figcaption>
+            </figure>
+
+
+            <!-- ===== RESEARCH ===== -->
+            <section class="cs-section" id="research">
+                <h2>Research</h2>
+                <p class="cs-sub">What we learned about users</p>
+
+                <p>[Research methods: literature articles, sources /references of experimental studies and virtual interview vids, empathy mapping, conduct competitive analysis (products), affinity maps, User Tests (via. 'Wizard of OZ')]</p>
+
+                <h3>References</h3>
+                <ul>
+                    <li>Duffy, A., Christie, G. J., & Moreno, S. (2022). <em>The challenges toward real-world implementation of digital health design approaches: narrative review.</em> JMIR Human Factors, 9(3), e35693. (Retrieved from: Apr 30, 2026) [URL: https://humanfactors.jmir.org/2022/3/e35693 ]</li>
+                    <li>Salas-Groves, E., Galyean, S., Alcorn, M., & Childress, A. (2023). <em>Behavior Change Effectiveness Using Nutrition Apps in People With Chronic Diseases: Scoping Review.</em> JMIR mHealth and uHealth, 11, e41235. [URL: https://doi.org/10.2196/41235 ]</li>
+                    <li>Dias, S. B., Oikonomidis, Y., Diniz, J. A., Baptista, F., Carnide, F., Bensenousi, A., Botana, J. M., Tsatsou, D., Stefanidis, K., Gymnopoulos, L., Dimitropoulos, K., Daras, P., Argiriou, A., Rouskas, K., Wilson-Barnes, S., Hart, K., Merry, N., Russell, D., Konstantinova, J., & Lalama, E. (2022). <em>Users’ Perspective on the AI-Based Smartphone PROTEIN App for Personalized Nutrition and Healthy Living: A Modified Technology Acceptance Model (mTAM) Approach.</em> Frontiers in Nutrition, 9. [URL: https://doi.org/10.3389/fnut.2022.898031 ]</li>
+                </ul>
+
+                <figure class="cs-figure">
+                    <img src="images/syncwell/literature-research.png" alt="Literature Research">
+                    <figcaption>Literature research from academic articles & experimental studies; as we explore (1) Design aspect of health apps, (2) nutrition & wellness, (3) weight affects of health tracking.</figcaption>
+                </figure>
+
+                <h3>Key insights</h3>
+                <div class="cs-cards">
+                    <div class="cs-card">
+                        <h3>Insight 1</h3>
+                        <p>Effective digital health design balances user experience and clinical safety. Bridging the gap requires collaboration among patients, clinicians, researchers, and designers to create solutions that are both user-friendly and clinically meaningful.</p>
+                    </div>
+                    <div class="cs-card">
+                        <h3>Insight 2</h3>
+                        <p>Effective mobile health apps must balance usability, user experience, and practical functionality. Integrating accessibility, trust, personalized guidance, and progress tracking creates more supportive tools for healthcare professionals' wellbeing.</p>
+                    </div>
+                    <div class="cs-card">
+                        <h3>Insight 3</h3>
+                        <p><em>"While combining gamification and AI-driven guidance is feasible, the key challenge is differentiation. Our design needs to go beyond combining existing features by offering unique, meaningful solutions that distinguish it from established apps."</em> - Our team</p>
+                    </div>
+                </div>
+            </section>
+
+            <h3>Empathy Mapping</h3>
+
+            <figure class="cs-figure">
+                <img src="images/syncwell/empathy-map.png" alt="Empathy Map">
+                <figcaption>Empathy Map (methods: Value sensitive design, autonomy, transparency, privacy & security). Analyzed user interview videos of two MyFitnessPal users.</figcaption>
+            </figure>
+
+            <h3>Affinity Map</h3>
+
+            <figure class="cs-figure">
+                <img src="images/syncwell/affinity-map.png" alt="Affinity Map">
+                <figcaption>Affinity Map. Summary analysis of user interview videos of two MyFitnessPal users.</figcaption>
+            </figure>
+
+            <h3>Competitive Analysis - Market research</h3>
+
+            <figure class="cs-figure">
+                <img src="images/syncwell/competitive-analysis.png" alt="Competitive Analysis">
+                <figcaption>Competitive Analysis. We researched, observed strengths & weaknesses of our products' competitiors in the economy.</figcaption>
+            </figure>
+
+            <!-- ===== OBSERVATIONS ===== -->
+            <section class="cs-section" id="observations">
+                <h2>Observations</h2>
+                <p class="cs-sub">Turning research into direction</p>
+
+                <h3>Persona</h3>
+                <figure class="cs-figure">
+                    <img src="images/syncwell/user-persona.png" alt="SyncWell user persona">
+                </figure>
+
+                <h3>Problem statement</h3>
+                <p><em>"How might beginners and returning average users use an AI chatbot and gamified app interface to receive personalized, step-by-step guidance in selecting workouts, nutrition plans, and health features, so that they can make informed choices about their health actions, navigate the app through adaptive recommendation pathways, and maintain long-term consistency through progress tracking, natively supported demonstrations, and motivational feedback loops?"</em></p>
+
+                <h3>Idealation /Feature Ideas</h3>
+                <figure class="cs-figure">
+                    <img src="images/syncwell/feature-ideas.png" alt="Feature Ideas">
+                </figure>
+
+                <h3>Design solution</h3>
+                <p>We designed <strong>SyncWell</strong>, a gamified, AI-integrated fitness app that helps beginners, returning users, and college students build healthier habits through personalized guidance and accessible navigation.</p>
+
+                <figure class="cs-figure">
+                    <img src="images/syncwell/user-storyboard.png" alt="User Storyboard">
+                </figure>
+
+                <p>After creating an account, users complete a short onboarding questionnaire to identify their fitness goals, priorities, and preferred plan. Based on their responses, SyncWell personalizes their experience by directing them to relevant dashboards:</p>
+                <ul>
+                    <li><strong>Nutrition Dashboard:</strong> Explore recipes, track nutritional goals, and receive AI-assisted guidance.</li>
+                    <li><strong>Workout Dashboard:</strong> Discover trending workouts, browse exercise categories, and filter routines by difficulty level.</li>
+                    <li><strong>Profile & Settings:</strong> Customize personal preferences, manage privacy, and update goals as their fitness journey evolves.</li>
+                </ul>
+                <p>With a simplified dashboard, intuitive bottom navigation, and an AI assistant, SyncWell provides users with clearer starting points and easier access to fitness resources—helping reduce information overload and encourage consistency.</p>
+
+            </section>
+
+            <!-- ===== TESTING & EVALUATION ===== -->
+            <section class="cs-section" id="testing">
+                <h2>Testing &amp; Evaluation</h2>
+
+                <div class="cs-grid-3">
+                    <figure class="cs-figure">
+                        <img src="images/syncwell/user-testing-1.png" alt="User Test #1">
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/syncwell/user-testing-2.png" alt="User Test #2">
+                    </figure>
+                </div>
+
+                <h3>Testing Methods & Participants</h3>
+                <p class="cs-sub">We conducted Wizard of Oz usability testing with university students from INFO 360 (Teams 01 and 07), representing SyncWell’s target demographic. Participants navigated our low-fidelity prototype and completed core tasks, including:</p>
+                <ul>
+                    <li>Navigating to the Nutrition page</li>
+                    <li>Navigating to the Workout page</li>
+                    <li>Viewing an exercise</li>
+                </ul>
+                <p>Using a think-aloud approach and follow-up questions, we observed navigation difficulties, user hesitations, and participants’ overall impressions.</p>
+
+                <h3>Key Findings & Design Improvements</h3>
+                <p>Participants appreciated SyncWell’s simple interface and motivational AI assistant. However, testing revealed that unclear navigation icons and hidden settings caused confusion. Participants also raised concerns that a social community feature could encourage unhealthy self-comparison. Additionally, they wanted more guidance and resources within the Nutrition and Recipe sections.</p>
+                <p>Based on this feedback, we refined the high-fidelity prototype (Figure 9) by:</p>
+                <ul>
+                    <li><em>Improving navigation clarity:</em> Replacing ambiguous icons and making profile settings and navigation options easier to identify.</li>
+                    <li><em>Removing the community hub:</em> Prioritizing individual progress over social comparison.</li>
+                    <li><em>Enhancing nutrition guidance:</em> Integrating the AI assistant more closely into the Nutrition and Recipe pages to provide additional information and resources.</li>
+                </ul>
+                <p>These changes helped create a more intuitive, focused experience. We also used a green color palette and rounded interface elements to reinforce a welcoming, health-oriented visual identity.</p>
+
+                <figure class="cs-figure">
+                    <img src="images/syncwell/user-journey-map.png" alt="User Journey Map">
+                    <figcaption>After our 'Wizard of OZ' user test, we created User Journey Map to identify process behind our users' experiences with Syncwell's draft prototype.</figcaption>
+                </figure>
+            </section>
+
+            <!-- ===== DESIGN CHOICES | RATIONALE ===== -->
+                <h2 id="rationale">Design Choices | Rationale</h2>
+
+                <div class="cs-choice">
+                <figure class="cs-figure">
+                    <img src="images/syncwell/figure-1-onboarding-screen.png" alt="Figure 1. Redesigned screen [Onboarding screen]">
+                    <figcaption>Figure 1. [Solution] [Onboarding screen]</figcaption>
+                </figure>
+
+                <p class="cs-label"><strong>Design Choice #1:</strong></p>
+                <p>An onboarding experience that allows user to (log in) if they have an account. Or (sign-up) if they’re a first-time user of SyncWell’s application.</p>
+
+                <p class="cs-label"><strong>Rationale:</strong></p>
+                <p>We design this onboarding process recognizing that users may or may not already have an account and giving them the option to create an account if they don’t already have one. This ensures users who already has account don’t have to go through hassles of creating one again, and users who don’t have an account can create one below.</p>
+
+                <figure class="cs-figure">
+                    <img src="images/syncwell/figure-2a-profile-setup-questions.png" alt="Figure 2a. Redesigned screen [Profile set-up/Questionnaires]">
+                    <figcaption>Figure 2a. [Solution] [Profile set-up & Questionnaires]</figcaption>
+                </figure>
+
+                <p class="cs-label"><strong>Design Choice #1:</strong></p>
+                <p>Setting goals and priorities with option of drag and dropping the presented options (left mock-up)</p>
+
+                <p class="cs-label"><strong>Rationale:</strong></p>
+                <p>We recognize that users can have information overload if presented multiple finding and overbearing information all at once. We determined the best strategy is tailoring the app to the user’s needs by narrowing down all the possible options that meets what the user is looking for and compliments their goals. SyncWell’s application is able to narrow down information and guidance quests to the users’ subjective and personal needs.</p>
+
+                <p class="cs-label"><strong>Design Choice #2:</strong></p>
+                <p>Choosing categories relevant to the users’ fitness journey goals (middle mock-up)</p>
+
+                <p class="cs-label"><strong>Rationale:</strong></p>
+                <p>We acknowledge that searching for resources and information throughout a text-heavy app can result in stress and overwhelming feelings, the category selection allows users to easily navigate to different dashboard sections such as nutrition, workouts, further resources, or AI chatbot assistance. By selecting up to maximum of 5 options presented, the application will narrow down possibilities and direct the user to the respective screen or page.</p>
+
+                <p class="cs-label"><strong>Design Choice #3:</strong></p>
+                <p>One-time subscription only (right-mockup)</p>
+
+                <p class="cs-label"><strong>Rationale:</strong></p>
+                <p>We did two presented options: a monthly subscription and an annual subscription. The monthly payment is for users who may be hesitant to join, and once they’re comfortable, they can swap to the annual plan and save around 30% compared to strictly monthly plans on other health fitness platforms. In addition, there’s no guarantee that users’ goals will be feasible or reached on other health platforms, but our platform ensures accuracy checking while providing ease of navigation to resources that users need.</p>
+
+                <figure class="cs-figure cs-figure-small">
+                    <img src="images/syncwell/figure-2b-welcomescreen.png" alt="Figure 2b. Redesigned screen [Welcome Screen]">
+                    <figcaption>Figure 2b. [Solution] [Welcome Screen]</figcaption>
+                </figure>
+
+                <p class="cs-label"><strong>Design Choice:</strong></p>
+                <p>Welcoming screen page after questionnaires are completed and subscription of choice is paid.</p>
+
+                <p class="cs-label"><strong>Rationale:</strong></p>
+                <p>Users need an indication that their answers and responses to the previous screens of questionnaires are successfully accounted for and that their payment transaction was successful. By incorporating SyncWell’s welcoming screen, users can immediately realize that they now have SyncWell’s features and access and are able to proceed accordingly to their intended designated page.</p>
+
+                <figure class="cs-figure">
+                    <img src="images/syncwell/figure-3-nutrition-dashboard.png" alt="Figure 3. Redesigned screen [Nutrition Dashboard]">
+                    <figcaption>Figure 3. [Solution] [Nutrition Dashboard]</figcaption>
+                </figure>
+
+                <p class="cs-label"><strong>Design Choice #1:</strong></p>
+                <p>Nutritional Category Dashboard with different, various healthy meals and recipes (left mock-up)</p>
+
+                <p class="cs-label"><strong>Rationale:</strong></p>
+                <p>We chose to present the Nutrition page as categories so that users can easily differentiate and process the broad options before narrowing down their choices of selection. In addition, users can add food and recipes by “starring” it and it’ll be saved in a digital shopping bag that’s like a folder, so that they can access and refer back easily to their favorited/starred foods and recipes.</p>
+
+                <p class="cs-label"><strong>Design Choice #2:</strong></p>
+                <p>Sub-recipe information with AI assistance (right mock-up)</p>
+
+                <p class="cs-label"><strong>Rationale:</strong></p>
+                <p>We choose to integrate an AI assistant for each individual recipe so that besides reading the overall recipe, users have the opportunity to find out and learn more about this recipe whether it’s to assess alignment with their health goals or other purposes. Users can access the AI assistant by clicking on “insights” that will direct them to AI chatbot that presents accurate, source-verified information.</p>
+
+                <figure class="cs-figure">
+                    <img src="images/syncwell/figure-3a-ai-assistant.png" alt="Figure 3a. Redesigned screen [Ai-integrated assistant]">
+                    <figcaption>Figure 3a. [Solution] [AI-integrated assistant]</figcaption>
+                </figure>
+
+                <p class="cs-label"><strong>Design Choice #1:</strong></p>
+                <p>AI overall, general chatbot (that assists in many areas throughout the app) (left mock-up)</p>
+
+                <p class="cs-label"><strong>Rationale:</strong></p>
+                <p>We chose to implement AI chatbot as it can efficient navigate users to the rightful resources and information needed, we built off from ChatGPT as an inspirational concept. Users have the option to upload photos of their food or meal and our AI assistant is more accurate than other health apps’ AI assistance (if any) with accuracy rate of 99.99%. And in addition, not many other existing health fitness apps have AI integration yet.</p>
+
+                <p class="cs-label"><strong>Design Choice #2:</strong></p>
+                <p>Side-Options Tab (right mock-up)</p>
+
+                <p class="cs-label"><strong>Rationale:</strong></p>
+                <p>Drawing from inspiration from ChatGPT, we included side-options tab so the user can easily refer back to past conversations and information they may want to retrieve again.</p>
+
+                <figure class="cs-figure cs-figure-small">
+                    <img src="images/syncwell/figure-4-workout-dashboard.png" alt="Figure 4. Redesigned screen [Workout Dashboard]">
+                    <figcaption>Figure 4. [Solution] [Workout Dashboard]</figcaption>
+                </figure>
+
+                <p class="cs-label"><strong>Design Choice #1:</strong></p>
+                <p>Popular /Trending Workouts Slideshow Options (swipe)</p>
+
+                <p class="cs-label"><strong>Rationale:</strong></p>
+                <p>We decided to implement a list of trending or popular workouts that has high reviews and ratings from real-life, actual people or global users of the app so that the user knows what workout routines has been working or most effective and which ones haven’t been as much. Successful workouts are easily identified instead of having to manually explore everything all at once.</p>
+
+                <p class="cs-label"><strong>Design Choice #2:</strong></p>
+                <p>Workout Category Dashboard</p>
+
+                <p class="cs-label"><strong>Rationale:</strong></p>
+                <p>We made each type and category of workouts easily identifiable so that the user can choose the type of workouts that best suits and meets their current goals and needs.</p>
+
+                <p class="cs-label"><strong>Design Choice #3:</strong></p>
+                <p>Saved Folder (for Workouts and Routines)</p>
+
+                <p class="cs-label"><strong>Rationale:</strong></p>
+                <p>We presented users the option to save their workouts and routines in a folder on top right of the screen, so that they can easily refer back to their recent workouts and easily retrievable during events like going to the gym or hanging out with friends /family.</p>
+
+                <p class="cs-label"><strong>Design Choice #4:</strong></p>
+                <p>Bottom tool-bar</p>
+
+                <p class="cs-label"><strong>Rationale:</strong></p>
+                <p>Throughout the application’s dashboards, we ensured that users have the ease to visit other parts of interface screen applications if they need to edit or change their profile/settings, access the AI assistant, go back to other dashboards and visit their current, daily progress of gamification streaks and goals so far.</p>
+
+                <figure class="cs-figure">
+                    <img src="images/syncwell/figure-4a-sub-category.png" alt="Figure 4a. Redesigned screen [Subcategory]">
+                    <figcaption>Figure 4a. [Solution] [Subcategory: “Strength” + “Barbell” Information]</figcaption>
+                </figure>
+
+                <p class="cs-label"><strong>Design Choice #1:</strong></p>
+                <p>[Category: Strength] Strength Workout Dashboard (left mock-up)</p>
+
+                <p class="cs-label"><strong>Rationale:</strong></p>
+                <p>Left mock-up is a further example once the user has clicked a category, for this instance, suppose the user wants to build their strength endurance or gain muscles, they would view all the individual workouts that leads to their specified, intended goal. We present ease of scrollable options with the option of filtering so beginners can have assisted guidance on knowing what workout is feasible or that they can start on without wasting time. Advance users who have mastered the beginners workout types, would want more specialized type or want a challenge; in which the filtering also benefits them too.</p>
+
+                <p class="cs-label"><strong>Design Choice #2:</strong></p>
+                <p>Additional information of specific workout routine (right mock-up)</p>
+
+                <p class="cs-label"><strong>Rationale:</strong></p>
+                <p>Certain users are visual learners in which we incorporated walk-through, tutorial YouTube videos that meets the needs of beginners or advanced users, in addition to textual information so that workout contents are easily accessible to users with different learning styles. In addition, there’s also the option to save their favorite workouts or current workouts.</p>
+
+                <figure class="cs-figure cs-figure-small">
+                    <img src="images/syncwell/figure-5-user-profile.png" alt="Figure 4. Redesigned screen [User Profile]">
+                    <figcaption>Figure 5. [Solution] [User Profile Adjustments]</figcaption>
+                </figure>
+
+                <p class="cs-label"><strong>Design Choice:</strong></p>
+                <p>User Profile Settings</p>
+
+                <p class="cs-label"><strong>Rationale:</strong></p>
+                <p>We recognize that the user needs a way if they ever want to update their username, change their weight goals, finding further help & support, update their privacy settings, or track their historical workout and nutritional patterns and we incorporated a profile page that allows the user to customize their goals and profile.</p>
+
+                <figure class="cs-figure">
+                    <img src="images/syncwell/figure-5a-customization-settings.png" alt="Figure 5a. Redesigned screen [Customization & Settings]">
+                    <figcaption>Figure 5a. [Solution] [Customization & Settings]</figcaption>
+                </figure>
+
+                <p class="cs-label"><strong>Design Choice #1:</strong></p>
+                <p>User Profile Customization</p>
+
+                <p class="cs-label"><strong>Rationale:</strong></p>
+                <p>We value diversity and customization and freedom of choice in SyncWell’s application and thus, incorporated profile options for the user to either: (1) change their username or profile icon,(2) select or change their gender (to fit and meet non-binary or LGBTQ+ needs), (3) select or change their weight and weight goals.</p>
+
+                <p class="cs-label"><strong>Design Choice #2:</strong></p>
+                <p>General Settings</p>
+
+                <p class="cs-label"><strong>Rationale:</strong></p>
+                <p>We recognize there should be a place where all settings-related tabs operate on such as editing notifications, changing privacy preferences, customizing app’s appearence like brightness versus dark contrast, language settings, etc.</p>
+
+                <figure class="cs-figure">
+                    <img src="images/syncwell/figure-5b-icon-username.png" alt="Figure 5b. Redesigned screen [Icon & Username]">
+                    <figcaption>Figure 5b. [Solution] [Icon & Username Customization]</figcaption>
+                </figure>
+
+                <p class="cs-label"><strong>Design Choice:</strong></p>
+                <p>[Further Demo] Change Profile Icon/Picture or Username</p>
+
+                <p class="cs-label"><strong>Rationale:</strong></p>
+                <p><strong>Figure 5b.</strong> Is a more detailed demo screen that shows further in-depth insights on how changing the profile icon/picture and username process works. For the username, the app tailors the user’s choice of username accordingly, ensuring no inappropriate or vile usernames are created nor displayed. Users are unable to create user names that violates SyncWell’s safety and equitable guidelines, ensuring a safe, comfortable experience for all global users.</p>
+
+                </div>
+                <!-- Copy the Problem / Solution / Design Choice / Rationale pattern above for each additional figure -->
+
+            <!-- ===== NAVIGATION FLOW ===== -->
+            <section class="cs-section" id="navigation-flow">
+                <h2>Navigation Flow</h2>
+                <p class="cs-sub">How users move through the app</p>
+                <figure class="cs-figure">
+                    <img src="images/syncwell/navigation-flow.png" alt="SyncWell navigation flow diagram">
+                    <figcaption>Navigation flow</figcaption>
+                </figure>
+            </section>
+
+
+
+            <!-- ===== LOW-FIDELITY ===== -->
+            <section class="cs-section" id="low-fidelity">
+                <h2>Low-fidelity</h2>
+                <p class="cs-sub">Early structural screens</p>
+
+                <h3>Low-fidelity Mockup</h3>
+                    <figure class="cs-figure">
+                        <img src="images/syncwell/low-fidelity.png" alt="Low-fidelity screen: inital mock-up">
+                        <figcaption>Low-fidelity</figcaption>
+                    </figure>
+            </section>
+
+            <!-- ===== HIGH-FIDELITY PROTOTYPE ===== -->
+            <section class="cs-section" id="high-fidelity">
+                <h2>High-fidelity Prototype</h2>
+                <p class="cs-sub">Final screen</p>
+
+                <figure class="cs-figure">
+                    <img src="images/syncwell/high-fidelity.png" alt="High-fidelity screen">
+                    <figcaption>High-fidelity /Finalized flow</figcaption>
+                </figure>
+
+
+                <h3>Try the prototype</h3>
+                <div class="cs-embed">
+                    <!-- In Figma: Share > Get embed code. Paste the iframe src below. -->
+                    <iframe
+                        src="https://gray-find-72917327.figma.site/login"
+                        title="SyncWell interactive prototype"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </section>
+
+            <!-- ===== LIMITATIONS & FUTURE PLAN ===== -->
+            <section class="cs-section" id="limitations">
+                <h2>Limitations &amp; Future Plan</h2>
+                <p class="cs-sub">What's missing and what comes next</p>
+
+                <h3>Limitations</h3>
+                <ul>
+                    <li>SyncWell is primarily designed for beginners and returning fitness users. Although workout filters accommodate different experience levels, its advanced content may not fully meet the needs of experienced fitness enthusiasts.</li>
+                    <li>The app assumes users have basic experience navigating mobile applications and may not fully accommodate children, older adults, or users with different accessibility and language needs.</li>
+
+                </ul>
+
+                <h3>Future plan</h3>
+                <ul>
+                    <li>Further develop gamification, advanced workout content, and additional features for experienced users. Refine the app's visual identity, including its color palette, logo, typography, and navigation.</li>
+                    <li>Introduce more language options, multilingual tutorial videos, subtitles, captions, and audio guidance to make SyncWell more accessible to users from diverse backgrounds.</li>
+                </ul>
+            </section>
+
+            <!-- ===== REFLECTION & LEARNING ===== -->
+            <section class="cs-section" id="reflection">
+                <h2>Reflection | Learnings</h2>
+
+                <h3>What I learned</h3>
+                <ul>
+                    <li>Designing beyond the screens:</li>
+                        <p>I learned that designing an app involves more complexity than expected, from accounting for multiple screens and interactions to balancing a unique visual identity with familiar, intuitive navigation./p>
+                    <li>Collaboration Value:</li>
+                        <p>Working with teammates and participating in peer reviews helped us identify design challenges, exchange perspectives, and develop ideas we may not have considered independently.</p>
+                    <li>What I'd do differently:</li>
+                        <p>With more time, I would explore and prototype additional gamification features to make SyncWell more engaging and interactive. This would allow us to further develop our original vision of making fitness feel more fun and motivating.</p>
+                </ul>
+            </section>
+
+            <!-- ===== NEXT PROJECT ===== -->
+            <a href="project-ai-journal.html" class="cs-next next-yellow">
+                <span>
+                    <small>Next project</small>
+                    <strong>AI Accountability Journal</strong>
+                </span>
+                <b aria-hidden="true">→</b>
+            </a>
+
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Tian-Jiao Song.</p>
+        <p>This site is not affiliated with the University of Washington.</p>
+    </footer>
+
+    <!-- Color-code [Problem] and [Solution] captions -->
+    <script>
+        document.querySelectorAll(".cs-figure figcaption").forEach(function (cap) {
+            var text = cap.textContent;
+            if (text.includes("[Problem]")) {
+                cap.classList.add("cap-problem");
+            } else if (text.includes("[Solution]")) {
+                cap.classList.add("cap-solution");
+            }
+        });
+    </script>
+
+    <!-- Highlight the current section in the left-side navigation -->
+    <script>
+        (function () {
+            var links = document.querySelectorAll(".cs-jump a");
+            var targets = [];
+
+            links.forEach(function (link) {
+                var el = document.querySelector(link.getAttribute("href"));
+                if (el) targets.push({ link: link, el: el });
+            });
+
+            function update() {
+                var current = null;
+                targets.forEach(function (t) {
+                    if (t.el.getBoundingClientRect().top <= 140) current = t;
+                });
+                links.forEach(function (l) { l.classList.remove("active"); });
+                if (current) current.link.classList.add("active");
+            }
+
+            window.addEventListener("scroll", update, { passive: true });
+            window.addEventListener("load", update);
+        })();
+    </script>
+
+</body>
+</html>

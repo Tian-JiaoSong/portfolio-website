@@ -1,0 +1,419 @@
+<!-- UX Case Study: Mind's Eye (screen) -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mind's Eye | Tian-Jiao Song</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="case-study.css">
+    <link rel="stylesheet" href="case-study-themes.css">
+</head>
+
+<body class="case-study theme-green">
+
+    <header class="top-header">
+        <a href="index.html" class="logo">PORTFOLIO</a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="index.html#work" class="nav-link active">Projects</a>
+            <a href="index.html#coursework" class="nav-link">Coursework</a>
+            <a href="about.html#contact" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <main class="cs-main">
+        <article class="cs-frame">
+
+            <!-- ===== HERO ===== -->
+            <a href="index.html#work" class="cs-back">← Back to all projects</a>
+
+            <p class="cs-kicker">04 / INFO 200 [Iridescent Mirror Future Design]</p>
+            <h1 class="cs-title">Mind's Eye</h1>
+            <p class="cs-lede">
+                What if people with memory loss could keep their memories, and clinicians could see more accurate information? I designed Mind's Eye (with my team), a speculative brain-chip concept that explores how technology could support mental health care and reduce stigma.
+            </p>
+
+            <div class="cs-tags">
+                <span>UI/UX</span>
+                <span>mobile app</span>
+                <span>healthcare</span>
+            </div>
+
+            <dl class="cs-facts">
+                <div><dt>Role</dt><dd>UX/UI Designer</dd></div>
+                <div><dt>Timeline</dt><dd>2 months</dd><dd>July 24'-August 24'</dd></div>
+                <div><dt>Team</dt><dd>Maple Mu, Tian-Jiao Song, Brandon Yoon, Solvvy Liu, Malik Messiah, Bethelhem Abiza, Will Feng, (Michael) Yifan Yu</dd></div>
+                <div><dt>Tools</dt><dd>[Figma]</dd></div>
+            </dl>
+
+            <!-- Cover image. To use an intro video instead, swap this block for the
+                 <div class="cs-video"> embed from the SyncWell page. -->
+            <figure class="cs-figure cover">
+                <img src="images/minds-eye/minds-eye-cover.png" alt="Mind's Eye final design shown on phone mockups">
+            </figure>
+
+            <nav class="cs-jump" aria-label="On this page">
+                <a href="#overview">Overview</a>
+                <a href="#research">Research</a>
+                <a href="#observations">Observations</a>
+                <a href="#rationale">Design Choices | Rationale</a>
+                <a href="#navigation-flow">Navigation Flow</a>
+                <a href="#high-fidelity">High-fidelity Prototype</a>
+                <a href="#limitations">Limitations &amp; Future Plan</a>
+                <a href="#reflection">Reflection</a>
+            </nav>
+
+            <!-- ===== OVERVIEW ===== -->
+            <section class="cs-section" id="overview">
+                <h2>Overview</h2>
+                <p class="cs-sub">The context, the problem, and the goal</p>
+
+                <div class="cs-three">
+                    <div class="cs-callout blue">
+                        <h3>The context</h3>
+                        <div>
+                            <p>Memory loss and mental illness can affect anyone, from older adults to teenages. Recent news shows how widespread and varied memory loss is. Mayo Clinic researchers identified a new type of memory loss called LANS, which affects the limbic system, the part of brain that regulates emotion, behavior, and memory.</p>
+                            <p>At the same time, advances in neurotherapy and companies already building brain chips, such as Neuralink, made us ask what a memory-recording technology could look like, and how it could support patients, clincians, and caregivers in healthcare.</p>
+                        </div>
+                    </div>
+                    <div class="cs-callout">
+                        <h3>The problem</h3>
+                        <div>
+                            <p>People with mental illness or mood symptoms such as anxiety and depression often struggle to report their symptoms accurately. Patients living with cognitive disease or memory impairment can also face worsening memory loss without enough support or resources in the healthcare field.</p>
+                            <p>This leaves clincians with incomplete information, and the stigma around memory loss and mental health can keep people from seeking help when they need it.</p>
+                        </div>
+                    </div>
+                    <div class="cs-callout purple">
+                        <h3>The goal</h3>
+                        <ul>
+                            <li>Explore a technology that records and stores memories to support people living with memory loss and mental illness.</li>
+                            <li>Help clinicians collect accurate, objective information without negatively affecting the patient.</li>
+                            <li>Support independence and quality of life, so people with memory loss can take part in daily life, work, and community.</li>
+                            <li>Reduce stigma around mental health and memory loss, and encourage people to seek help.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>My contribution</h3>
+                <ul>
+                    <li><strong>[Researched]</strong> Researched academic, scholarly, and experimental studies sources to learn more about the problem-scope of memory loss in patients.</li>
+                    <li><strong>[Designed]</strong> Designed high-fidelity Mind's Eye Brain Chip prototype alongside two other designer members.</li>
+                </ul>
+            </section>
+
+            <!-- ===== RESEARCH ===== -->
+            <section class="cs-section" id="research">
+                <h2>Research</h2>
+                <p class="cs-sub">[What we learned about users / What the research showed]</p>
+
+                <p>[Research methods: secondary research (via. scholarly, experimental studies sources)]</p>
+
+                <figure class="cs-figure">
+                    <img src="images/minds-eye/minds-eye-research-1.png" alt="Research synthesis board for Mind's Eye (1)">
+                    <figcaption>Statistics found from secondary sources</figcaption>
+                </figure>
+
+                <figure class="cs-figure">
+                    <img src="images/minds-eye/minds-eye-research-2.png" alt="Research synthesis board for Mind's Eye (2)">
+                    <figcaption>Brain Chips quality (secondary sources)</figcaption>
+                </figure>
+
+                <h3>Secondary Sources</h3>
+                <p>I drew on 11 sources, including Alzheimer's Association research, Neuralink and Pew Research reports, a University of Washington Tech Policy Lab paper, and news coverage. The full list is in a Google Doc.</p>
+
+                <a class="cs-slides-link"
+                href="https://docs.google.com/document/d/1sHmYGKaPWi6Y1gsDuaTfgmqqHah02Ds_QRWGIjIewXo/edit?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer">
+                    View all secondary sources in Google Docs <b>↗</b>
+                </a>
+
+            </section>
+
+            <!-- ===== OBSERVATIONS ===== -->
+            <section class="cs-section" id="observations">
+                <h2>Observations</h2>
+                <p class="cs-sub">Turning research into direction</p>
+
+                <figure class="cs-figure">
+                    <img src="images/minds-eye/minds-eye-quote.png" alt="Mind's Eye [Quote - Alek Wek]">
+                </figure>
+
+                <h3>Problem statement</h3>
+                <p>People living with memory loss, depression, or anxiety often struggle to recall and report their experiences accurately, and healthcare offers them too few supports. As a result, clinicians work with incomplete information, patients lose track of important memories, and stigma can keep people from seeking help.</p>
+                <p><strong>How might we</strong> design a memory-recording technology that helps patients keep and revisit their memories, gives clinicians more objective information, and does so without burdening or stigmatizing the patient?</p>
+
+                <h3>Design solution</h3>
+                <p>Mind's Eye is a concept for a brain chip that records memories and stores them for the individual's future use, paired with an app where patients can review their moods and memories. It explores how this kind of technology could support people living with memory loss and mental illness, help clinicians collect more objective information without burdening patients, and reduce the stigma around memory loss and mental health.</p>
+                <p>Key features include:</p>
+                <ul class="cs-revisions">
+                    <li><strong>Weekly mood report readings:</strong> a weekly summary of the user's moods, so patients and clinicians can spot patterns over time instead of relying on memory alone.</li>
+                    <li><strong>Customizable emotions and moods, with a report journal:</strong> users can personalize how they label their emotions and add journal entries, which supports more accurate reporting of mood symptoms like anxiety or depression.</li>
+                    <li><strong>Accessible memory files:</strong> videos and clips of important or cherished memories are stored in one place, so people with memory loss can revisit meaningful moments.</li>
+                    <li><strong>Privacy authentication through facial recognition:</strong> only the user can open their memories and mood data, which matters for information this personal.</li>
+                </ul>
+
+                <!-- Design Solution Proposal Slides -->
+                <figure class="cs-figure">
+                    <img src="images/minds-eye/minds-eye-overview.png" alt="Mind's Eye Overview">
+                </figure>
+                <figure class="cs-figure">
+                    <img src="images/minds-eye/minds-eye-potential-benefits.png" alt="Mind's Eye Proposed Benefits">
+                </figure>
+                <figure class="cs-figure">
+                    <img src="images/minds-eye/minds-eye-current-state.png" alt="Current State of Mind's Eye">
+                </figure>
+            </section>
+
+
+            <!-- ===== DESIGN CHOICES | RATIONALE ===== -->
+            <section class="cs-section" id="rationale">
+                <h2>Design Choices | Rationale</h2>
+
+                <div class="cs-choice">
+                    <figure class="cs-figure">
+                        <img src="images/minds-eye/minds-eye-design-choices.png" alt="Design Choices of Mind's Eye">
+                    </figure>
+
+                    <section class="cs-section" id="rationale">
+                        <p>We designed Mind's Eye around how hard it can be for people with memory loss, depression, or anxiety to describe their experiences accurately. A weekly mood report and a customizable emotion journal let patients show how they have felt over time, in their own words, so a medical professional can collect the information they need without adding effort for the patient. Memory files keep important videos and clips in one place, so people can revisit moments that matter to them.</p>
+
+                        <p>Because memories and mood data are so personal, and mental health can still carry stigma, we added facial recognition to open the app. It keeps the information private while staying easy to use for someone who may struggle to remember a password. Together, these choices aim to make the technology feel supportive and trustworthy for patients and useful for clinicians.</p>
+                    </section>
+                </div>
+
+
+                <!-- Copy a whole <div class="cs-choice"> block for each additional figure.
+                     For a single phone screen, use <figure class="cs-figure cs-figure-small">. -->
+            </section>
+
+            <!-- ===== NAVIGATION FLOW ===== -->
+            <section class="cs-section" id="navigation-flow">
+                <h2>Navigation Flow</h2>
+                <p class="cs-sub">How users move through the app</p>
+
+                <p class="cs-flow">
+                    <span>Face ID login</span> →
+                    <span>Home</span> →
+                    <span>Weekly mood report</span> →
+                    <span>Customize emotions + journal</span> →
+                    <span>Memory files</span>
+                </p>
+
+                <ol class="cs-steps">
+                    <li><strong>Privacy authentication:</strong> the user opens the app and verifies their identity with facial recognition, so only they can see their memories and mood data.</li>
+                    <li><strong>Home:</strong> after unlocking, the user lands on a home screen with access to their mood reports, journal, and memory files.</li>
+                    <li><strong>Weekly mood report:</strong> the user reviews a summary of how they have felt over the past week.</li>
+                    <li><strong>Customize emotions and report journal:</strong> from the report, the user can personalize their emotion labels and add journal notes.</li>
+                    <li><strong>Memory files:</strong> the user opens saved videos and clips of important memories and revisits them.</li>
+                </ol>
+            </section>
+
+
+            <!-- ===== HIGH-FIDELITY PROTOTYPE ===== -->
+            <section class="cs-section" id="high-fidelity">
+                <h2>High-fidelity Prototype</h2>
+                <p class="cs-sub">Final screens</p>
+
+                <div class="cs-grid-3">
+                    <figure class="cs-figure">
+                        <img src="images/minds-eye/minds-eye-login-screen.png" alt="High-fidelity screen 1: Login Portal">
+                        <figcaption>High-fidelity [1]: Login Portal for Patient (or) Provider</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/minds-eye/minds-eye-signup-patient.png" alt="High-fidelity screen 2: Patient Sign-up">
+                        <figcaption>High-fidelity [2]: Patient Account Register & Sign-up screen</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/minds-eye/minds-eye-signup-provider.png" alt="High-fidelity screen 3: Provider Sign-up">
+                        <figcaption>High-fidelity [3]: Provider Account Register & Sign-up screen</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/minds-eye/minds-eye-facescan-1.png" alt="High-fidelity screen 4: Login Authentication">
+                        <figcaption>High-fidelity [4]: Login Authentication process screen</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/minds-eye/minds-eye-facescan-2.png" alt="High-fidelity screen 5: Login Face scan (authentication)">
+                        <figcaption>High-fidelity [5]: Login authentication through face scan</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/minds-eye/minds-eye-dashboard.png" alt="High-fidelity screen 6: Mind's Eye Main Dashboard (Home Page)">
+                        <figcaption>High-fidelity [6]: Mind's Eye Dashboard, Main Home Page</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/minds-eye/minds-eye-version-info.png" alt="High-fidelity screen 7: Mind's Eye Version Info.">
+                        <figcaption>High-fidelity [7]: Mind's Eye Version Info.</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/minds-eye/minds-eye-version-update-info.png" alt="High-fidelity screen 8: Updates and Ver. Info">
+                        <figcaption>High-fidelity [8]: Updates & Further Ver. Info (Details)</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/minds-eye/minds-eye-weekly-moodchart.png" alt="High-fidelity screen 9: Mood Chart">
+                        <figcaption>High-fidelity [9]: Mood Chart displaying patient's weekly mood readings (trends)</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/minds-eye/minds-eye-memory-folders.png" alt="High-fidelity screen 10: Memory Folders of the Patient">
+                        <figcaption>High-fidelity [10]: Patient's Memory Folders</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/minds-eye/minds-eye-memory-folders-vidclips.png" alt="High-fidelity screen 11: Video Clips inside Memory Folders (of Patient)">
+                        <figcaption>High-fidelity [11]: Video Clips inside Memory Folders of the Patient</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/minds-eye/minds-eye-memory-vidclips-perms.png" alt="High-fidelity screen 12: Permissions via. Face Scan (Video Clip Access in Memory Folders)">
+                        <figcaption>High-fidelity [12]: Permissions via. Face Scan (Video Clip Access in Memory Folders)</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/minds-eye/minds-eye-HRV.png" alt="High-fidelity screen 13: Daily HRV Reading insight">
+                        <figcaption>High-fidelity [13]: Daily HRV Reading insight</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/minds-eye/minds-eye-happiness-mood.png" alt="High-fidelity screen 14: Happiness Mood Report">
+                        <figcaption>High-fidelity [14]: Happiness Mood Report</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/minds-eye/minds-eye-saddness-mood.png" alt="High-fidelity screen 15: Saddness Mood Report">
+                        <figcaption>High-fidelity [15]: Saddness Mood Report</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/minds-eye/minds-eye-contentment-mood.png" alt="High-fidelity screen 16: Contentment Mood Report">
+                        <figcaption>High-fidelity [16]: Contentment Mood Report</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/minds-eye/minds-eye-mood-datefilter.png" alt="High-fidelity screen 17: Mood Report - Day Filters">
+                        <figcaption>High-fidelity [17]: Mood Report - Day Filters (applied to each mood)</figcaption>
+                    </figure>
+                </div>
+
+                <h3>Try the prototype</h3>
+                <div class="cs-embed cs-embed-tall">
+                    <iframe
+                        src="https://embed.figma.com/proto/3YPoOuYxkg7DKgdc5mtk1B/Brain-Chip?node-id=31-2625&starting-point-node-id=31%3A2625&t=xNd2qFNP8PINDUQv-1&embed-host=share"
+                        title="Mind's Eye interactive prototype"
+                        loading="lazy"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+                <div class="prototype-button-container">
+                    <a class="cs-slides-link"
+                        href="https://www.figma.com/proto/3YPoOuYxkg7DKgdc5mtk1B/Brain-Chip?node-id=31-2052&starting-point-node-id=31%3A2625&t=34lNwnxkzliTFpIN-1"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                            Open prototype in Figma <b>↗</b>
+                    </a>
+                </div>
+
+                <!-- INFO 200 Teaching Assistant's Quote -->
+                <blockquote class="cs-quote">
+                    <p class="cs-quote-label">👩‍💻 Quote</p>
+                    <p class="cs-quote-text">
+                        “Great pitch with relevant statistics and anecdotes. I also appreciated the comparison between current brain chips and your prototype. Good ethical considerations and how they would be mitigated. Finally, your prototype showed some improvement and detail, especially considering that the recordings require additional face ID recognition. This values the safety and privacy of the consumer. Great work!”
+                    </p>
+                    <footer class="cs-quote-source">
+                        <strong>Julie Vandenbrouck</strong>
+                        <span>INFO 200 Teaching Assistant</span>
+                    </footer>
+                </blockquote>
+            </section>
+
+            <!-- ===== LIMITATIONS & FUTURE PLAN ===== -->
+            <section class="cs-section" id="limitations">
+                <h2>Limitations &amp; Future Plan</h2>
+                <p class="cs-sub">What's missing and what comes next</p>
+
+                <h3>Limitations</h3>
+                    <ul>
+                        <li><strong>A speculative concept:</strong> Mind's Eye imagines a memory-recording brain chip. It is a design prototype, not a working medical device, and its effects on memory loss or mental illness haven't been tested or proven.</li>
+                        <li><strong>Secondary research only:</strong> our findings come from articles, reports, and news coverage, not from interviews with patients, caregivers, or clinicians, so we haven't confirmed that the features meet their real needs.</li>
+                        <li><strong>Unresolved ethical and privacy questions:</strong> storing a person's memories raises concerns about consent, data security, and who can access the information. Facial recognition protects the app, but it doesn't answer these larger questions, and public opinion on brain implants remains cautious.</li>
+                        <li><strong>Limited prototype scope:</strong> the Figma prototype shows the core experience, with weekly mood reports, memory files, and authentication, but not every situation, such as a clinician view or what happens when a user can't unlock the app.</li>
+                    </ul>
+
+                <h3>Future plan</h3>
+                    <ul>
+                        <li><strong>Test with real users:</strong> interview and usability-test with people affected by memory loss and mood disorders, caregivers, and medical professionals, then refine the features based on what they say.</li>
+                        <li><strong>Design a clinician experience:</strong> add a view where medical professionals can review the information they need, with the patient's permission.</li>
+                        <li><strong>Deepen privacy and consent:</strong> design clear consent, data-control, and sharing settings, and add backup ways to unlock the app for users who can't use facial recognition.</li>
+                        <li><strong>Consult experts:</strong> work with neuroscientists, ethicists, and healthcare professionals to check what is realistic and what safeguards are needed.</li>
+                    </ul>
+            </section>
+
+            <!-- ===== REFLECTION ===== -->
+            <section class="cs-section" id="reflection">
+                <h2>Reflection | Learnings</h2>
+
+                <h3>What I learned</h3>
+                <ul>
+                    <li><strong>Leading beyond my role:</strong> our team of eight struggled at first to reach consensus. Half of us wanted to focus on brain chips and memory loss, and the other half wanted to explore social media's effects on mental health. I stepped beyond my role as UX designer to facilitate brainstorming sessions, which taught me that a designer can help a team move forward, not only produce screens.</li>
+                    <li><strong>Merging different perspectives:</strong> instead of choosing one idea over the other, we combined them. Mind's Eye addresses how mood affects patients with cognitive diseases or mental illnesses, drawing on the social media mental health angle, and it includes weekly mood chart readings that track patterns over time. I learned that disagreement can lead to a stronger concept when the team looks for what each idea adds.</li>
+                    <li><strong>What I'd do differently:</strong> I would bring in patients, caregivers, or clinicians earlier, through interviews or feedback sessions, so the features are shaped by the people who would use them and not only by research articles.</li>
+                </ul>
+            </section>
+
+            <!-- ===== NEXT PROJECT ===== -->
+            <a href="project-brain-bloom.html" class="cs-next next-blue">
+                <span>
+                    <small>Next project</small>
+                    <strong>Brain-Bloom: Allowance Mobile App</strong>
+                </span>
+                <b aria-hidden="true">→</b>
+            </a>
+
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Tian-Jiao Song.</p>
+        <p>This site is not affiliated with the University of Washington.</p>
+    </footer>
+
+    <!-- Color-code [Problem] and [Solution] captions -->
+    <script>
+        document.querySelectorAll(".cs-figure figcaption").forEach(function (cap) {
+            var text = cap.textContent;
+            if (text.includes("[Problem]")) {
+                cap.classList.add("cap-problem");
+            } else if (text.includes("[Solution]")) {
+                cap.classList.add("cap-solution");
+            }
+        });
+    </script>
+
+    <!-- Highlight the current section in the left-side navigation -->
+    <script>
+        (function () {
+            var links = document.querySelectorAll(".cs-jump a");
+            var targets = [];
+
+            links.forEach(function (link) {
+                var el = document.querySelector(link.getAttribute("href"));
+                if (el) targets.push({ link: link, el: el });
+            });
+
+            function update() {
+                var current = null;
+                targets.forEach(function (t) {
+                    if (t.el.getBoundingClientRect().top <= 140) current = t;
+                });
+                links.forEach(function (l) { l.classList.remove("active"); });
+                if (current) current.link.classList.add("active");
+            }
+
+            window.addEventListener("scroll", update, { passive: true });
+            window.addEventListener("load", update);
+        })();
+    </script>
+
+</body>
+</html>

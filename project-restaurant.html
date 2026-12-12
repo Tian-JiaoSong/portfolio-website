@@ -1,0 +1,488 @@
+<!-- UX Case Study: OpenTable Restaurant application (screen) -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Application | Tian-Jiao Song</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="case-study.css">
+</head>
+
+<body class="case-study">
+
+    <header class="top-header">
+        <a href="index.html" class="logo">PORTFOLIO</a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="index.html#work" class="nav-link active">Projects</a>
+            <a href="index.html#coursework" class="nav-link">Coursework</a>
+            <a href="about.html#contact" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <main class="cs-main">
+        <article class="cs-frame">
+
+            <!-- ===== HERO ===== -->
+            <a href="index.html#work" class="cs-back">← Back to all projects</a>
+
+            <p class="cs-kicker">01 / UX@UW</p>
+            <h1 class="cs-title">Restaurant Application</h1>
+            <p class="cs-lede">
+                Usability issues & complex interfaces led to the analysis of OPENTABLE and TOAST POS as we redesign restaraunt systems for hosts and servers.
+            </p>
+
+            <div class="cs-tags">
+                <span>UI/UX</span>
+                <span>mobile app</span>
+                <span>restaurant</span>
+            </div>
+
+            <dl class="cs-facts">
+                <div><dt>Role</dt><dd>UX &amp; Product Designer</dd></div>
+                <div><dt>Timeline</dt><dd>5 months</dd><dd>Oct 25'- Feb 26'</dd></div>
+                <div><dt>Team</dt>
+                    <dd>UX@UW Design Lab:</dd>
+                    <dd>Tian-Jiao, Aashish, Rachel, Thu, Louis</dd>
+                </div>
+                <div><dt>Tools</dt><dd>Figma, FigJam</dd></div>
+            </dl>
+
+            <figure class="cs-figure cover">
+                <img src="images/restaurant/restaurant_final_mockup_display.png" alt="Restaurant application final design shown on phone mockups">
+            </figure>
+
+            <nav class="cs-jump" aria-label="On this page">
+                <a href="#overview">Overview</a>
+                <a href="#research">Research</a>
+                <a href="#observations">Observations</a>
+                <a href="#rationale">Design Choices | Rationale</a>
+                <a href="#low-fidelity">Low-fidelity</a>
+                <a href="#high-fidelity">High-fidelity Prototype</a>
+                <a href="#reflection">Reflection</a>
+            </nav>
+
+            <!-- ===== OVERVIEW ===== -->
+            <section class="cs-section" id="overview">
+                <h2>Overview</h2>
+                <p class="cs-sub">The client, the problem, and the goal</p>
+
+                <div class="cs-three">
+                    <div class="cs-callout blue">
+                        <h3>The client</h3>
+                        <div>
+                            <p>Tyger Tyger is a fast-paced Sichuan restaraunt known for its dishes of China. As dishes arrive continuously with busy atmosphere during peak hours, seamless coordination and communication between the host, servers, and customers is essential for a great dining experience. The team relies on OpenTable for managing reservations, walk-ins, table statuses, and guest requests.</p>
+                            <p>Working alongside a Tyger Tyger server (Monica Li) as the client, I redesigned the OpenTable's interface to eliminate friction for servers during peak service hours.</p>
+                        </div>
+                    </div>
+                    <div class="cs-callout">
+                        <h3>The problem</h3>
+                        <p>Restaurant servers and hosts need a way to coordinate table status, reservations, and floor updates in real time across OpenTable <em>(a website/app)</em> and Toast POS <em>(a restaurant point-of-sale and management system)</em> without navigating complex menus. Clunky interfaces and sync delays slow down quick decisions during rush hours - causing staff stress and frustrating guests with wait times and seat mix-ups.</p>
+                    </div>
+                    <div class="cs-callout purple">
+                        <h3>The goal</h3>
+                        <ul>
+                            <li>Improving usability for servers and hosts through redesign of OpenTable.</li>
+                            <li>Supporting restaraunt servers with efficient floor management plans and information retrieval.</li>
+                            <li>Improving restaraunt experience for guests and customers.</li>
+                            <li>Identifying shortfalls and painpoints with the current OpenTable application. Observe how that affects overall dining experience.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>My contribution</h3>
+                <ul>
+                    <li>[Researched] Interviewed 2 servers from Restaurants (Monica Li + 2nd panelist), documented observations of OPEN TABLE & TOAST POS platforms on behalf of my team.</li>
+                    <li>[Designed] High-fidelity and low-fidelity prototypes of OPENTABLE application.</li>
+                </ul>
+            </section>
+
+            <!-- ===== RESEARCH ===== -->
+            <section class="cs-section" id="research">
+                <h2>Research</h2>
+                <p class="cs-sub">What we learned about users</p>
+
+                <p>[Research methods: interviews, questionnaires, observation, documentation. Also pain point identifications, Affinity Map via. FigJam.]</p>
+
+                <h3>📝 User Interview Documentation</h3>
+
+                <a class="cs-doc-link"
+                    href="https://tinyurl.com/UXDesignLabUserInterview"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                        <img src="images/restaurant/interview-doc.png"
+                            alt="Preview of the user interview documentation in Google Docs">
+                        <span class="cs-doc-badge">Open in Google Docs ↗</span>
+                </a>
+
+                <p></p>
+
+                <figure class="cs-figure">
+                    <img src="images/restaurant/customer-journey-map.png" alt="Customer Journey Map">
+                    <figcaption>[Caption: Customer Journey Map]</figcaption>
+                </figure>
+
+                <p>We conducted an in-person User Interview with two Restaraunt servers at Design Lab’s Panel Event. Interviews were recorded with permission regarding areas of improvements for redesigning the OpenTable Application. We then transferred our documented notes and stakeholders’ critiques onto a Customer Journey Map, serving as our guide and direction with the current user experience of the OpenTable application.</p>
+
+                <p>From our stakeholders’ critiques and perspectives, we created an Affinity Map that highlights OpenTable’s successes and failures, what each stakeholders’ goals and needs are, with quotes included that provided real-interaction perspective of the application’s usability issues.</p>
+
+                <figure class="cs-figure">
+                    <img src="images/restaurant/affinity-map.png" alt="Research synthesis board">
+                    <figcaption>[Caption: Affinity Map of interview findings]</figcaption>
+                </figure>
+
+                <h3>🔎 Pain Points</h3>
+                <figure class="cs-figure">
+                    <img src="images/restaurant/pain-points-1.png" alt="Research synthesis board">
+                </figure>
+                <figure class="cs-figure">
+                    <img src="images/restaurant/pain-points-2.png" alt="Research synthesis board">
+                    <figcaption>[Caption: Shortcomings and limitations with current OPENTABLE system]</figcaption>
+                </figure>
+
+                <h3>Key insights</h3>
+                <div class="cs-cards">
+                    <div class="cs-card">
+                        <h3>Insight 1</h3>
+                        <p><em>"As a non-technical user I should know what I’m doing. The app should make it easy for hosts to navigate while talking to customers. It would be preferable to make the colors calm; I like the color-coded feature. Make it simple but not too complicated."</em></p>
+                        <p>- Panelist #2</p>
+                    </div>
+                    <div class="cs-card">
+                        <h3>Insight 2</h3>
+                        <p><em>"When it's rush hour, you don't want to click the same thing multiple times. Waitlists and reservations are currently stacked or nested on top of each other; making it difficult to seat guests. You'd have to expand the nested section to search for important details."</em></p>
+                        <p>- Panelist #1 (Monica Li)</p>
+                    </div>
+                    <div class="cs-card">
+                        <h3>Insight 3</h3>
+                        <p><em>"If VIP is late, their group party would be at the very top because they were the oldest reservation -and until they arrive, they keep remaining at the top instead of fallback to the bottom with how the application's currently designed."</em></p>
+                        <p>- Panelist #1 (Monica Li)</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== OBSERVATIONS ===== -->
+            <section class="cs-section" id="observations">
+                <h2>Observations</h2>
+                <p class="cs-sub">Turning research into direction</p>
+
+                <h3>Annotated Screens</h3>
+                <figure class="cs-figure">
+                    <img src="images/restaurant/annotated-screen-observation.png" alt="Annotated Screens; observation">
+                </figure>
+
+                <p>We analyzed how restaraunt servers and hosts interacts with the OpenTable interface and system, and problems identified with the interviews.</p>
+
+                <h3>Design Solution</h3>
+                <p>My design team in UX@UW Design Lab proposed revisions by re-designing OPENTABLE application so that restaurant servers and hosts are able to quickly navigate to important information during rush/peak hours for certainty and clarity in serving their customers.</strong></p>
+                <p>Documented revisions include:</p>
+                <ul class="cs-revisions">
+                    <li><strong>Implementing an icon that identifies or signals what the current available seatings are to locate comfortable seating for a party</strong></li>
+                    <li><strong>Ensuring table layout coloring are contrasting from the interface backgrounds for ease of viewing</strong></li>
+                    <li><strong>Reorganizing and restructuring nested sections for ease of navigation and finding information that servers need</strong></li>
+                    <li><strong>Ensuring VIP arrangements are filtered towards the bottom if parties take more than 10-15 minutes to arrive</strong></li>
+                    <li><strong>Redesigning the Guest Party Page and incorporating “allergy/accomodations"</strong></li>
+                    <li><strong>Ensuring there’s an efficient system for customers to view allergy information and forward information to kitchen staff ahead of time</strong></li>
+                </ul>
+
+                <!-- ===== DESIGN CHOICES | RATIONALES ===== -->
+                <h2 id="rationale">Design Choices | Rationales</h2>
+
+                <figure class="cs-figure">
+                    <img src="images/restaurant/figure1-problem.png" alt="Figure 1. [Problem]">
+                    <figcaption>Figure 1. [Problem] Reservations and Seating Dashboard</figcaption>
+                </figure>
+
+                <p><strong>Problem 1.</strong></p>
+                <p>The table layout colors are blended in with the background, making it hard for hosts and servers to distinguish or navigate to tables easily.</p>
+                <p><strong>Problem 2.</strong></p>
+                <p>Currently with the initial design, nested sections have to be expanded by clicking drop-downs for availability and visibility to servers. However, servers would need to access important information (i.e. party details, reservation details, special events, server details, etc.) when assisting customers and guests.</p>
+                <p><strong>Problem 3.</strong></p>
+                <p>There’s currently no implementation that displays or indicates what comfortable seatings are in place to ensure customers’ satisfaction and enjoyable dining experience. <strong>[7]</strong></p>
+
+                <figure class="cs-figure">
+                    <img src="images/restaurant/figure1a-solution-redesign.png" alt="Figure 1a. [Solution] Re-Design">
+                    <figcaption>Figure 1a. [Solution] Re-Design : Reservations and Seating Dashboard</figcaption>
+                </figure>
+
+                <p><strong>Design Choice #1:</strong></p>
+                <p>Selection of floor plans within the restaurant; includes both main/ground floor (top and bottom floors if any).</p>
+
+                <p><strong>Rationale:</strong></p>
+                <p>Originally the floor selection wasn’t viewable or highlighted that much as it’s located in the bottom right corner of the initial screen which would require the server to click further in order to access different floor plans. This redesign is to ensure the server has holistic expectation and intuition of every layout structure in the restaurant so they could easily refer to the seat avaliability view during rush, peak hours. We ensured the tables and structures are still viewable while the floor selection menu is present but doesn’t take up too much space on the interface’s screen and maintaining click-ability.</p>
+
+                <p><strong>Design Choice #2:</strong></p>
+                <p>More differentiating colors that contrast the background (servers could better absorb table details versus buttons)</p>
+
+                <p><strong>Rationale:</strong></p>
+                <p>The current table and seating colors are closely in sync with the background in similar color, while it’s important to keep the same grey tone, a slightly brighter gray would help servers better differentiate between layout structures and toolbars (buttons) during peak hours where quick decisions needed to be made.</p>
+
+                <p><strong>Design Choice #3:</strong></p>
+                <p>Nested sections are redesigned to differentiate between waitlists and reservations with guest information cards separated for more clarity; with the option to search for a customer by their name or phone number.</p>
+
+                <p><strong>Rationale:</strong></p>
+                <p>The current nested section appears too complex and is the main complaint from our observed user interviews as it’s hard to retrieve the needed information during rush hours and servers would have to take more time to navigate each customer cards and it’s disorganized with no clarity in differentiation of features. Our goal of this redesign is to simplify the complex interface by separating the “waitlists” and “reservations” more as servers could get them mixed up, and to give them the freedom to also search for their target customer if there’s multiple parties on hold.</p>
+
+                <figure class="cs-figure">
+                    <img src="images/restaurant/figure1b-solution-redesign.png" alt="Figure 1b. [Solution] Re-Design">
+                    <figcaption>Figure 1b. [Solution] Re-Design : Seat Avaliability Scanner</figcaption>
+                </figure>
+
+                <p><strong>Design Choice #4:</strong></p>
+                <p>A clickable scanner for seat availability that updates automatically through integrated WiFi detection or digital footage detection.</p>
+
+                <p><strong>Rationale:</strong></p>
+                <p>During peak hours, servers would need to keep track which seatings are occupied or what tables are needed to be cleaned while also directing guests and customers to a clean table or based on their preferences. We decided to integrate a scanner that connects with either WiFi detection or digital footage to consistently and accurately update servers on avalaible seatings so that they could direct the party to their designated tables, increasing customer satisfaction and reducing confusion during wait times. Click once to activate the scanner and have it assess the restaurant seatings, click again to undo if servers need to access different information or navigate elsewhere in the application.</p>
+
+                <figure class="cs-figure">
+                    <img src="images/restaurant/figure2-problem.png" alt="Figure 2. [Problem]">
+                    <figcaption>Figure 2. [Problem] Guest Party Lists</figcaption>
+                </figure>
+
+                <p><strong>Problem 4.</strong></p>
+                <p>Delayed/late parties are still pending on top of waitlist which causes inconsistency and confusion for servers. <strong>[3]</strong></p>
+
+                <figure class="cs-figure">
+                    <img src="images/restaurant/figure2a-solution.png" alt="Figure 2a. [Solution] Re-Design">
+                    <figcaption>Figure 2a. [Solution] VIP Guest Filtering for Delayed Parties</figcaption>
+                </figure>
+
+                <p><strong>Design Choice #1:</strong></p>
+                <p>Filtering out delayed reservations longer than 10-15 minutes towards the bottom of the Party List.</p>
+
+                <p><strong>Rationale:</strong></p>
+                <p>Servers cannot stay up-to-date on valid reservation parties to serve as VIP parties are kept up top (even if they’re late), resulting in long wait times for other customers. To decrease wait times and clear confusion, delayed parties are automatically moved towards the bottom section where “Delayed” is shown after exceeding a limited amount of time so that servers can serve the next guests and stay up to date on reservations.</p>
+
+                <figure class="cs-figure">
+                    <img src="images/restaurant/figure3-problem.png" alt="Figure 3. [Problem]">
+                    <figcaption>Figure 3. [Problem] Shift Overview</figcaption>
+                </figure>
+
+                <p><strong>Problem 5.</strong></p>
+                <p>The guest and party information overview are not easily accessible as servers would first have to go through data and statistical insights (such as cover count reports and party size data) before they could navigate to the information they need. During rush/peak hours, this is critical as servers would want to just get straight to the information they need to assist customers and meet their special accommodations. <strong>(Below) Figure 3a. Shows the current navigation of the application. [4]</strong> In addition, the title “Shift Overview” is ambiguous that could lead to different interpretations and meaning, such as servers guessing it’s about their shift information instead of customers’ and parties’.</p>
+
+                <p><strong>Problem 6.</strong></p>
+                <p>There’s no dietary or allergy information that’s to be displayed to the servers and cooks/kitchen staff. Certain guests may have different accommodations. <strong>[5]</strong></p>
+
+                <figure class="cs-figure">
+                    <img src="images/restaurant/figure3a-problem-pt1.png" alt="Figure 3a. [Problem] (pt1)">
+                </figure>
+
+                <figure class="cs-figure">
+                    <img src="images/restaurant/figure3a-problem-pt2.png" alt="Figure 3a. [Problem] (pt2)">
+                </figure>
+
+                <figure class="cs-figure">
+                    <img src="images/restaurant/figure3a-problem-pt3.png" alt="Figure 3a. [Problem] (pt3)">
+                    <figcaption>Figure 3a. [Problem] Shift Overview Navigation Flow</figcaption>
+                </figure>
+
+                <p><em>😕 “Shift Overview” Tab → Data and Statistical Insights → Party and Guest Info</em></p>
+
+                <figure class="cs-figure">
+                    <img src="images/restaurant/figure3b-problem.png" alt="Figure 3b. [Problem]">
+                    <figcaption>Figure 3b. [Problem] Allergy /Special Accomodation Insights</figcaption>
+                </figure>
+
+                <figure class="cs-figure">
+                    <img src="images/restaurant/figure3c-solution-redesign-ptA.png" alt="Figure 3c. [Solution] Re-design - Part A">
+                    <figcaption>Figure 3c. [Solution] Part A</figcaption>
+                </figure>
+
+                <p><strong>Design Choice:</strong></p>
+                <p>Menu tabs are reorganized for more clarity and “Shift Overview” was renamed as “Serve Customers” so that servers would know this tab leads to information about the guests and parties. In addition, data insights are on separate tab to avoid mixing these two information interchangeably.</p>
+
+                <p><strong>Rationale:</strong></p>
+                <p>The initial menu tab had both customer /guests information and data, statistical insights in the same tab that could cause confusion or unnecessary information when the server’s goal is to serve their customers. By dividing the two information (customer info & data insights) into separate tabs, this makes information more organized and clear to the server.</p>
+
+                <figure class="cs-figure">
+                    <img src="images/restaurant/figure3d-solution-redesign-ptB.png" alt="Figure 3d. [Solution] Re-design - Part B">
+                    <figcaption>Figure 3d. [Solution] Part B</figcaption>
+                </figure>
+
+                <p><strong>Design Choice:</strong></p>
+                <p>Implemented Dietary/Allergy Accommodations note section that updates synchronously with guests’ responses. </p>
+
+                <p><strong>Rationale:</strong></p>
+                <p>While the application has Special Occasion, Food and Drink Preferences, Guest Requests, there should be consideration towards allergies and dietary needs of different customers to ensure an enjoyable dining experience. The new digital Dietary/Allergy Note updates and syncs with customers’ digital responses so that staff can consistently and efficiently meet the needs of their customers.</p>
+
+                <figure class="cs-figure">
+                    <img src="images/restaurant/figure3e-solution-redesign-ptC.png" alt="Figure 3e. [Solution] Re-design - Part C">
+                    <figcaption>Figure 3e. [Solution] Part C</figcaption>
+                </figure>
+
+                <p><strong>Design Choice:</strong></p>
+                <p>A section, separate tab was made named “Data Insights (Service)” which holds all post-service information such as guest party sizes by history, cover count reports, covers by time, and cover counts by source.</p>
+                
+                <p><strong>Rationale</strong></p>
+                <p>We chose to keep the original presentation and graph structure of data and statistical insights the same, but just move all these information onto a separate tab because it’s initially mixed interchangeably with customer information. We presented the same information that’s scrollable in a separate tab so servers could access the information they need without confusion or difficult navigation finding.</p>
+
+            </section>
+
+            <!-- ===== LOW-FIDELITY ===== -->
+            <section class="cs-section" id="low-fidelity">
+                <h2>Low-fidelity</h2>
+                <p class="cs-sub">Early structural screens (layout & structure)</p>
+
+                <h3>Sketches</h3>
+                <div class="cs-grid-2">
+                    <figure class="cs-figure">
+                        <img src="images/restaurant/restaraunt-low-fidelity-sketch.png" alt="Hand-drawn sketches">
+                        <figcaption>Early sketches</figcaption>
+                    </figure>
+                </div>
+
+                <h3>Changes</h3>
+                <p><strong>Figure (1)</strong> provides a cleaner, simplified nested section where servers can efficiently switch between waitlists and reservations without confusion from the two sections being bundled up with each other. In addition to having holistic floor plan layouts, and the option of searching customers by their name or phone number if there’s too many cards at once.</p>
+                <p><strong>Figure (2)</strong> shows an implemented seat avaliability scanner that updates consistently and accurately in sync with restaraunts digital footage or WiFi syncing; it shows clean, open seats as well as occupied seats or seats that still needs to be cleaned so that during rush hours, servers can quickly direct parties to an open spot from the waitlist.</p>
+                <p><strong>Figure (3)</strong> shows delayed VIP parties who have exceeded the time limit of 10-15 minutes being automatically moved towards the bottom of management dashboard so that servers have the opportunity to assist other parties in line; resulting in less wait time and reducing confusion.</p>
+                <p><strong>Figure (4)</strong> shows Menu Tabs being rearranged to differentiate between accessing customer and party information (versus) data statistical insights. Servers are able to navigate to their designated information without having two different sections cross interchangeably.</p>
+                <p><strong>Figure (5)</strong> shows each parties’ information, including their dietary and allergy accommodations so servers could quickly assist during peak hours. Information provided by the customers are also sent automatically to the kitchen staff for food and drink preparation efficiencies.</p>
+                <p>Lastly,<strong> Figure (6)</strong> has all the data insights of each post-service gathered so servers could refer back to their progress/shift for the day or access historical documented information (if needed).</p>
+
+
+                <h3>Low-fidelity Mockups</h3>
+                <div class="cs-grid-3">
+                    <figure class="cs-figure">
+                        <img src="images/restaurant/low-fidelity-screen-1.png" alt="Low-fidelity screen 1: layout clarity and simplified nested sections">
+                        <figcaption>Low-fidelity [1]: Layout clarity & simplified nested sections</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/restaurant/low-fidelity-screen-2.png" alt="Low-fidelity screen 2: seat and table availability">
+                        <figcaption>Low-fidelity [2]: Seat /table avaliability</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/restaurant/low-fidelity-screen-3.png" alt="Low-fidelity screen 3: waitlist friction reduction">
+                        <figcaption>Low-fidelity [3]: Waitlist friction reduction</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/restaurant/low-fidelity-screen-4.png" alt="Low-fidelity screen 4: organized menu tabs">
+                        <figcaption>Low-fidelity [4]: Organized Menu Tabs</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/restaurant/low-fidelity-screen-5.png" alt="Low-fidelity screen 5: dietary and allergy accommodations">
+                        <figcaption>Low-fidelity [5]: Dietary /allergy accomodations</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/restaurant/low-fidelity-screen-6.png" alt="Low-fidelity screen 6: historical data insights">
+                        <figcaption>Low-fidelity [6]: Historical Data Insights</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+
+            <!-- ===== HIGH-FIDELITY PROTOTYPE ===== -->
+            <section class="cs-section" id="high-fidelity">
+                <h2>High-fidelity Prototype</h2>
+                <p class="cs-sub">Final Screens</p>
+
+                <figure class="cs-figure">
+                    <img src="images/restaurant/OpenTable [1].png" alt="High-fidelity [1]">
+                    <figcaption>High-fidelity [1]: Cleaner and organized layout navigations; reducing confusion between waitlists & reservations. Implemented appropriate color-coded seats based on shared-user-conventions. The idea behind color-codes, is the server can click to turn the seats into red (occupied) / yellow (waiting) / green (open).</figcaption>
+                </figure>
+
+                <figure class="cs-figure">
+                    <img src="images/restaurant/OpenTable [2].png" alt="High-fidelity [2]">
+                    <figcaption>High-fidelity [2]: Seat avaliability scanner that auto-detects open tables, seats, or occupied tables.</figcaption>
+                </figure>
+
+                <figure class="cs-figure">
+                    <img src="images/restaurant/OpenTable [3].png" alt="High-fidelity [3]">
+                    <figcaption>High-fidelity [3]: Delayed parties exceeding 15 mins, automatically gets moved to bottom of dashboard. Allows servers to efficiently shift their priorities.</figcaption>
+                </figure>
+
+                <figure class="cs-figure">
+                    <img src="images/restaurant/OpenTable [4].png" alt="High-fidelity [4]">
+                    <figcaption>High-fidelity [4]: Menu tabs separating customer/parties information and statistical insights.</figcaption>
+                </figure>
+
+                <figure class="cs-figure">
+                    <img src="images/restaurant/OpenTable [5].png" alt="High-fidelity [5]">
+                    <figcaption>High-fidelity [5]: Incorporated special accomodations (i.e. dietary, allergy, occassions). Is referred to kitchen staff.</figcaption>
+                </figure>
+
+                <figure class="cs-figure">
+                    <img src="images/restaurant/OpenTable [6].png" alt="High-fidelity [6]">
+                    <figcaption>High-fidelity [6]: Statistics and data of restaraunt's performances throughout.</figcaption>
+                </figure>
+            </section>
+
+            <!-- ===== REFLECTION & LEARNING ===== -->
+            <section class="cs-section" id="reflection">
+                <h2>Reflection | Learnings</h2>
+
+                <h3>What I learned</h3>
+                <ul>
+                    <li>User-centered design:</li>
+                        <p>I learned how stakeholder interviews can reveal real workflow challenges and areas for improvement. Interviewing restaurant servers helped me understand the difficulties of managing waitlists during busy hours and design around their needs.</p>
+                    <li>Team collaboration:</li>
+                        <p>I learned the importance of sharing research observations, discussing design decisions, and documenting annotations consistently so our team could communicate the reasoning behind our redesign.</p>
+                    <li>What I'd do differently:</li>
+                        <p>I would interview a larger and more diverse group of restaurant servers and hosts across different restaurants. This would help us uncover additional perspectives and overlooked challenges, leading to a more comprehensive redesign.</p>
+                </ul>
+            </section>
+
+            <!-- ===== NEXT PROJECT ===== -->
+            <a href="project-syncwell.html" class="cs-next">
+                <span>
+                    <small>Next project</small>
+                    <strong>SyncWell: Health Fitness</strong>
+                </span>
+                <b aria-hidden="true">→</b>
+            </a>
+
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Tian-Jiao Song.</p>
+        <p>This site is not affiliated with the University of Washington.</p>
+    </footer>
+
+    <!-- ===== COLORED-CAPTION (accompanying each Figure Img) ===== -->
+    <script>
+        document.querySelectorAll(".cs-figure figcaption").forEach(function (cap) {
+            var text = cap.textContent;
+            if (text.includes("[Problem]")) {
+                cap.classList.add("cap-problem");
+            } else if (text.includes("[Solution]")) {
+                cap.classList.add("cap-solution");
+            }
+        });
+    </script>
+
+    <!-- ===== NAVIGATION BAR OPTIONS (LEFT SCREEN) ===== -->
+    <script>
+    (function () {
+        var links = document.querySelectorAll(".cs-jump a");
+        var targets = [];
+
+        links.forEach(function (link) {
+            var el = document.querySelector(link.getAttribute("href"));
+            if (el) targets.push({ link: link, el: el });
+        });
+
+        function update() {
+            var current = null;
+            targets.forEach(function (t) {
+                if (t.el.getBoundingClientRect().top <= 140) current = t;
+            });
+            links.forEach(function (l) { l.classList.remove("active"); });
+            if (current) current.link.classList.add("active");
+        }
+
+        window.addEventListener("scroll", update, { passive: true });
+        window.addEventListener("load", update);
+    })();
+    </script>
+
+</body>
+</html>

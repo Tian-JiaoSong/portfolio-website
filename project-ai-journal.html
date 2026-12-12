@@ -1,0 +1,430 @@
+<!-- UX Case Study: AI Accountability Journal (screen); INFO 198 Exploring Informations | AI Fundamentals -->
+
+<!-- UX Case Study: AI Accountability Journal (screen) -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Accountability Journal | Tian-Jiao Song</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="case-study.css">
+    <link rel="stylesheet" href="case-study-themes.css">
+</head>
+
+<body class="case-study theme-yellow">
+
+    <header class="top-header">
+        <a href="index.html" class="logo">PORTFOLIO</a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="index.html#work" class="nav-link active">Projects</a>
+            <a href="index.html#coursework" class="nav-link">Coursework</a>
+            <a href="about.html#contact" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <main class="cs-main">
+        <article class="cs-frame">
+
+            <!-- ===== HERO ===== -->
+            <a href="index.html#work" class="cs-back">← Back to all projects</a>
+
+            <p class="cs-kicker">03 / Self-Directed Project</p>
+            <h1 class="cs-title">AI Accountability Journal</h1>
+            <p class="cs-lede">
+                AI tools can mislead people through bias, misinformation, and hallucinated results, yet few tools help everyday users reflect on when AI helps or harms them. I designed a prototype of a journal, letting users log AI recommendations, mark them as helpful, neutral, or harmful, and see reliability trends overtime.
+            </p>
+
+            <div class="cs-tags">
+                <span>UI/UX</span>
+                <span>AI ethics</span>
+                <span>human-centered</span>
+            </div>
+
+            <dl class="cs-facts">
+                <div><dt>Role</dt><dd>UX/UI Designer, UX Researcher</dd></div>
+                <div><dt>Timeline</dt><dd>4 months</dd><dd>September 25'- December 25' </dd></div>
+                <div><dt>Team</dt><dd>Solo - Tian-Jiao Song</dd></div>
+                <div><dt>Tools</dt><dd>[Figma, FigJam, Figma Make AI (for inspiration only!)]</dd></div>
+            </dl>
+
+            <!-- Cover image. To use a YouTube intro video instead, swap this block for the
+                 <div class="cs-video"> embed from the SyncWell page. -->
+            <figure class="cs-figure cover">
+                <div class="cs-video">
+                    <iframe
+                        src="https://drive.google.com/file/d/1ohvnDWdKkVE-s4XSN6SM-5xBh75DnBqv/preview"
+                        title="AI Accountability Journal: Video Demo of Final Prototype"
+                        loading="lazy"
+                        allow="autoplay; fullscreen"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <figcaption>Video Demo Walkthrough of Final Prototype (Intro)</figcaption>
+            </figure>
+
+            <nav class="cs-jump" aria-label="On this page">
+                <a href="#overview">Overview</a>
+                <a href="#research">Research</a>
+                <a href="#observations">Observations</a>
+                <a href="#navigation-flow">Navigation Flow</a>
+                <a href="#low-fidelity">Low-fidelity</a>
+                <a href="#high-fidelity">High-fidelity Prototype</a>
+                <a href="#limitations">Limitations &amp; Future Plan</a>
+                <a href="#reflection">Reflection</a>
+            </nav>
+
+            <!-- ===== OVERVIEW ===== -->
+            <section class="cs-section" id="overview">
+                <h2>Overview</h2>
+                <p class="cs-sub">The context, the problem, and the goal</p>
+
+                <div class="cs-three">
+                    <div class="cs-callout blue">
+                        <h3>The context</h3>
+                        <div>
+                            <p>Professionals, employees, and students across many industries now rely on AI for decision support and productivity. They turn to it for efficient workflows, accurate insights, and personal guidance in their daily tasks. As AI shapes more of these choices, whether people | users can trust and question its output matters more.</p>
+                            <p>This project began in my "INFO 198A: AI Fundamentals" class, where I wanted to use UX Design process to address complications within AI and LLMs. My initial research was on Meta Llama 3.1, Meta AI showing lack of transparency and understanding behind how AI performs and why.</p>
+                            <p>This led me to explore an AI tool that uses simple language, so researchers, students, non-technical users can reflect on AI's impact across various industries (ex: healthcare, education, media, mental health, law & finance).</p>
+                        </div>
+                    </div>
+                    <div class="cs-callout">
+                        <h3>The problem</h3>
+                        <div>
+                            <p>While using AI, people often encounter misinformation, bias, or hallucinated results. These experiences can lead to real-world harm; from misinformed choices to exclusion and loss of trust.</p>
+                            <p>This limits the long-term credibility and ethical integration of AI technologies. Few tools help everyday users track or reflect on when AI helps, misleads, or harms them.</p>
+                        </div>
+                    </div>
+                    <div class="cs-callout purple">
+                        <h3>The goal</h3>
+                        <ul>
+                            <li>Apply the UX design process, from research to a Figma prototype, to a real challenge in AI and large language models.</li>
+                            <li>Design a simple way for users to log AI interactions and mark them as helpful, neutral, or harmful.</li>
+                            <li>Visualize AI reliability over time and across fields, such as healthcare, education, and finance.</li>
+                            <li>Prompt ethical reflection through pop-ups and short reflection pages, without pressure or judgment.</li>
+                            <li>Make AI accountability understandable for non-technical users through plain language and a neutral, trustworthy interface.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>My contribution</h3>
+                <ul>
+                    <li><strong>[Researched]</strong> Reviewed 24 sources across healthcare, mental health, social media, education, history, finance, and law to identify where AI recommendations have helped or harmed people. Also analyzed Meta Llama 3.1 and Meta AI to understand gaps in AI transparency.</li>
+                    <li><strong>[Designed]</strong> Figma Prototype of an AI Accountability Journal where users log AI interactions, mark outcomes as helpful, neutral, or harmful, and view reliability trends and reflection prompts.</li>
+                    <li><strong>[Presented]</strong> The concept and prototype to classmates through a slide deck and short screen-recorded tutorial.</li>
+                </ul>
+            </section>
+
+            <!-- ===== RESEARCH ===== -->
+            <section class="cs-section" id="research">
+                <h2>Research</h2>
+                <p class="cs-sub">What we learned about users</p>
+
+                <p>[Research methods: review sources across different industry sectors, Figma Research Board (via. FigJam & sticky notes)]</p>
+
+                <figure class="cs-figure">
+                    <img src="images/ai-journal/AI-Journal-Research.png" alt="Research synthesis board for the AI Accountability Journal">
+                    <figcaption>Research Synthesis Board (across all sources); via. FigJam</figcaption>
+                </figure>
+
+                <h3>Presentation Slides</h3>
+
+                <div class="cs-slides">
+                    <iframe
+                        src="https://docs.google.com/presentation/d/e/2PACX-1vTKfLsEcBkqcT0pmIPNCocbVZ6yuzC1wC1v338pHqVzfFCxiYdqPW2X0PmcmmF3d79oe8eZuFqvxBTo/embed?start=false&loop=false&delayms=3000"
+                        title="AI Accountability Journal presentation slides"
+                        loading="lazy"
+                        allowfullscreen
+                        mozallowfullscreen="true"
+                        webkitallowfullscreen="true">
+                    </iframe>
+                </div>
+
+                <a class="cs-slides-link"
+                href="https://docs.google.com/presentation/d/1Ivi2Y_AvhF2G7XaJtkm-kHDjZAhhAeYG1Pok-OWqkuw/edit?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer">
+                    Open slide deck in Google Slides <b>↗</b>
+                </a>
+
+                <h3>Project Document</h3>
+                <p>Contains: Proposal, Design Process Timeline, Sources & Citations</p>
+
+                <div class="cs-pdf">
+                    <iframe
+                        src="https://drive.google.com/file/d/1j_G63mquVMJ7jaE84kATbJWCGcjjgcrg/preview"
+                        title="AI Accountability Journal project document"
+                        loading="lazy"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+                <a class="cs-slides-link"
+                href="https://drive.google.com/file/d/1j_G63mquVMJ7jaE84kATbJWCGcjjgcrg/view"
+                target="_blank"
+                rel="noopener noreferrer">
+                    Open document in Google Drive <b>↗</b>
+                </a>
+
+
+                <h3>Key insights</h3>
+                <div class="cs-cards">
+                    <div class="cs-card">
+                        <h3>Insight 1: Every field pairs benefits with risks</h3>
+                        <p>Across healthcare, finance, social media, and law, the sources I reviewed describe AI's benefits and risks side by side. This showed that people need a way to weigh both, not just adopt AI or avoid it. [2][11][20][24]</p>
+                    </div>
+                    <div class="cs-card">
+                        <h3>Insight 2: "Helpful" depends on who is asking</h3>
+                        <p>Research on culture and AI found that most respondents across cultural groups believed their environment shapes what they want from AI. European Americans emphasized control over AI, while Chinese respondents emphasized connection with it. So the journal lets users judge outcomes for themselves instead of using one fixed standard. [16]</p>
+                    </div>
+                    <div class="cs-card">
+                        <h3>Insight 3: AI risks grow as adoption grows</h3>
+                        <p>In finance, cyberattacks have increased over the past decade, and deepfakes and hackers are raising data threats as AI advances. Risks change over time, which is why the journal tracks reliability across time. [20]</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== OBSERVATIONS ===== -->
+            <section class="cs-section" id="observations">
+                <h2>Observations</h2>
+                <p class="cs-sub">Turning research into direction</p>
+
+                <!--
+                <h3>Persona</h3>
+                <figure class="cs-figure">
+                    <img src="images/ai-journal/persona.png" alt="AI Accountability Journal user persona">
+                </figure>
+                -->
+
+                <h3>Problem statement</h3>
+                <p><em>"How might we design an experience that helps people think critically about AI?"</em></p>
+                <ul>
+                    <li><em>How might we design an experience that encourages critical thinking about AI reliability and bias?</em></li>
+                    <li><em>How might we help users reflect on and track when AI systems are helpful, harmful, or neutral?</em></li>
+                    <li><em>How might we visualize the impact of AI behavior across different fields, such as healthcare, education, and creative industries?</em></li>
+                    <li><em>How might we empower people to take action or report harm when AI outputs are misleading?</em></li>
+                    <li><em>How might we make AI accountability accessible to non-technical users?</em></li>
+                </ul>
+
+                <h3>Design solution</h3>
+                <p>The AI Accountability Journal lets users log AI recommendations on a timeline, tag outcomes as helpful, neutral, or harmful, and see reliability trends overtime, with reflection prompts that encourage ethical thinking about AI.</p>
+                <p>Key features include:</p>
+                <ul class="cs-revisions">
+                    <li><strong>AI recommendation timeline:</strong> each AI recommendation is logged in one place, so users can look back at what AI suggested and what happened.</li>
+                    <li><strong>Outcome tagging:</strong> users mark each result as helpful, neutral, or harmful with a simple, low-effort interaction.</li>
+                    <li><strong>Reliability insights:</strong> visual data shows how reliable AI has been over time.</li>
+                    <li><strong>Reflection prompts:</strong> short pop-ups ask questions such as "What patterns do you notice?" and "How does this make you feel about AI accountability?"</li>
+                    <li><strong>Category assessments:</strong> quizzes help users evaluate AI recommendations by category, starting with social media.</li>
+                    <li><strong>Latest AI news:</strong> a news feed gives users real examples of AI in the world to reflect on.</li>
+                </ul>
+            </section>
+
+
+            <!-- ===== NAVIGATION FLOW ===== -->
+            <section class="cs-section" id="navigation-flow">
+                <h2>Navigation Flow</h2>
+                <p class="cs-sub">How users move through the app</p>
+
+                <figure class="cs-figure">
+                    <img src="images/ai-journal/ai-journal-user-journey-map.png" alt="AI Accountability Journal navigation flow diagram">
+                    <figcaption>Navigation flow</figcaption>
+                </figure>
+            </section>
+
+            <!-- ===== LOW-FIDELITY ===== -->
+            <section class="cs-section" id="low-fidelity">
+                <h2>Low-fidelity</h2>
+                <p class="cs-sub">Early structural screens</p>
+
+                <h3>Sketches: Low-fidelity</h3>
+                <figure class="cs-figure">
+                    <img src="images/ai-journal/ai-journal-wireframe.png" alt="Hand-drawn Low-fidelity of AI Accountability Journal screens">
+                    <figcaption>Low-fidelity /Early sketches</figcaption>
+                </figure>
+            </section>
+
+            <!-- ===== HIGH-FIDELITY PROTOTYPE ===== -->
+            <section class="cs-section" id="high-fidelity">
+                <h2>High-fidelity Prototype</h2>
+                <p class="cs-sub">Final screens</p>
+
+                <!-- Grid 1 -->
+                <div class="cs-grid-3">
+                    <figure class="cs-figure">
+                        <img src="images/ai-journal/ai-journal-highfidelity-1.png" alt="High-fidelity screen 1: Welcome Screen">
+                        <figcaption>High-fidelity [1]: Welcome Screen</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/ai-journal/ai-journal-highfidelity-2.png" alt="High-fidelity screen 2: Account Creation">
+                        <figcaption>High-fidelity [2]: Account Creation</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/ai-journal/ai-journal-highfidelity-3.png" alt="High-fidelity screen 3: About App">
+                        <figcaption>High-fidelity [3]: About App</figcaption>
+                    </figure>
+                </div>
+                <!-- Grid 2 -->
+                <div class="cs-grid-3">
+                    <figure class="cs-figure">
+                        <img src="images/ai-journal/ai-journal-highfidelity-4.png" alt="High-fidelity screen 4: Dropdown Menu">
+                        <figcaption>High-fidelity [4]: Dropdown Menu</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/ai-journal/ai-journal-highfidelity-5.png" alt="High-fidelity screen 5: Project Research Process">
+                        <figcaption>High-fidelity [5]: Project Research Process</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/ai-journal/ai-journal-highfidelity-6.png" alt="High-fidelity screen 6: Categories | Options">
+                        <figcaption>High-fidelity [6]: Categories | Options</figcaption>
+                    </figure>
+                </div>
+                <!-- Grid 3 -->
+                <div class="cs-grid-3">
+                    <figure class="cs-figure">
+                        <img src="images/ai-journal/ai-journal-highfidelity-7.png" alt="High-fidelity screen 7: Reference 1 [Example]">
+                        <figcaption>High-fidelity [7]: Reference 1 [Example]</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/ai-journal/ai-journal-highfidelity-8.png" alt="High-fidelity screen 8: Reference 1 Pop-up">
+                        <figcaption>High-fidelity [8]: Reference 1 Pop-up</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/ai-journal/ai-journal-highfidelity-9.png" alt="High-fidelity screen 9: Reference 2 [Example]">
+                        <figcaption>High-fidelity [9]: Reference 2 [Example]</figcaption>
+                    </figure>
+                </div>
+                <!-- Grid 4 -->
+                <div class="cs-grid-3">
+                    <figure class="cs-figure">
+                        <img src="images/ai-journal/ai-journal-highfidelity-10.png" alt="High-fidelity screen 10: Community Forum">
+                        <figcaption>High-fidelity [10]: Community Forum</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/ai-journal/ai-journal-highfidelity-11.png" alt="High-fidelity screen 11: AI Latest News">
+                        <figcaption>High-fidelity [11]: AI Latest News</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/ai-journal/ai-journal-highfidelity-12.png" alt="High-fidelity screen 12: Time Log">
+                        <figcaption>High-fidelity [12]: Time Log</figcaption>
+                    </figure>
+                </div>
+                <!-- Grid 5 -->
+                <div class="cs-grid-3">
+                    <figure class="cs-figure">
+                        <img src="images/ai-journal/ai-journal-highfidelity-13.png" alt="High-fidelity screen 13: Account Settings">
+                        <figcaption>High-fidelity [13]: Account Settings</figcaption>
+                    </figure>
+                    <figure class="cs-figure">
+                        <img src="images/ai-journal/ai-journal-highfidelity-14.png" alt="High-fidelity screen 14: Surveys/Feedback">
+                        <figcaption>High-fidelity [14]: Surveys/Feedback</figcaption>
+                    </figure>
+                </div>
+
+                <h3>Try the prototype</h3>
+                <div class="cs-embed">
+                    <!-- In Figma: Share > Get embed code. Paste the iframe src below. -->
+                    <iframe
+                        src="https://embed.figma.com/proto/aPCHfqV7DPd5Xfi46H3Ikj/AI-Accountability-Journal?page-id=0%3A1&node-id=1-2&p=f&viewport=470%2C263%2C0.5&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=1%3A2&embed-host=share"
+                        title="AI Accountability Journal interactive prototype"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </section>
+
+            <!-- ===== LIMITATIONS & FUTURE PLAN ===== -->
+            <section class="cs-section" id="limitations">
+                <h2>Limitations &amp; Future Plan</h2>
+                <p class="cs-sub">What's missing and what comes next</p>
+
+                <h3>Limitations</h3>
+                <ul>
+                    <li><strong>Limited assessment coverage:</strong> I built the "AI recommendation assessment" quizzes only for the social media category, so users can't yet explore the other fields in the prototype.</li>
+                    <li><strong>Not tested with users:</strong> this was a self-directed class project, so the prototype's usability and reflection prompts haven't been validated with real users.</li>
+                    <li><strong>Prototype scope:</strong> the Figma prototype shows the core flow, but it isn't a working app, and its AI reliability data is illustrative.</li>
+                </ul>
+
+                <h3>Future plan</h3>
+                <ul>
+                    <li><strong>Expand the assessments:</strong> add assessment flows for healthcare, finance, education, law, mental health, and history, so users can navigate more screens and see a wider range of outcomes.</li>
+                    <li><strong>Run user testing:</strong> present the prototype to students and everyday users and ask whether the app is easy to understand, what could be improved, and how they feel about tracking AI accountability.</li>
+                    <li><strong>Refine from feedback:</strong> adjust the tagging, reliability insights, and reflection prompts based on what testers say.</li>
+                </ul>
+            </section>
+
+            <!-- ===== REFLECTION ===== -->
+            <section class="cs-section" id="reflection">
+                <h2>Reflection | Learnings</h2>
+
+                <h3>What I learned</h3>
+                <ul>
+                    <li><strong>UX can address AI's complications:</strong> my Meta Llama 3.1 and Meta AI analysis showed a lack of transparency in how AI performs and why. Designing for plain language and ethical reflection showed me how UX can make complex AI topics more approachable.</li>
+                    <li><strong>Research shapes the design:</strong> reviewing sources across healthcare, finance, education, law, and social media, and seeing how culture shapes what people want from AI, helped me choose features such as outcome tagging and reflection prompts instead of designing from assumptions.</li>
+                    <li><strong>What I'd do differently:</strong> I would build the AI recommendation assessments for every category, not just social media, so users could move through more screens and flows in the prototype. I would also test the prototype with users earlier.</li>
+                </ul>
+            </section>
+
+            <!-- ===== NEXT PROJECT ===== -->
+            <a href="project-minds-eye.html" class="cs-next next-green">
+                <span>
+                    <small>Next project</small>
+                    <strong>Mind's Eye</strong>
+                </span>
+                <b aria-hidden="true">→</b>
+            </a>
+
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Tian-Jiao Song.</p>
+        <p>This site is not affiliated with the University of Washington.</p>
+    </footer>
+
+    <!-- Color-code [Problem] and [Solution] captions -->
+    <script>
+        document.querySelectorAll(".cs-figure figcaption").forEach(function (cap) {
+            var text = cap.textContent;
+            if (text.includes("[Problem]")) {
+                cap.classList.add("cap-problem");
+            } else if (text.includes("[Solution]")) {
+                cap.classList.add("cap-solution");
+            }
+        });
+    </script>
+
+    <!-- Highlight the current section in the left-side navigation -->
+    <script>
+        (function () {
+            var links = document.querySelectorAll(".cs-jump a");
+            var targets = [];
+
+            links.forEach(function (link) {
+                var el = document.querySelector(link.getAttribute("href"));
+                if (el) targets.push({ link: link, el: el });
+            });
+
+            function update() {
+                var current = null;
+                targets.forEach(function (t) {
+                    if (t.el.getBoundingClientRect().top <= 140) current = t;
+                });
+                links.forEach(function (l) { l.classList.remove("active"); });
+                if (current) current.link.classList.add("active");
+            }
+
+            window.addEventListener("scroll", update, { passive: true });
+            window.addEventListener("load", update);
+        })();
+    </script>
+
+</body>
+</html>

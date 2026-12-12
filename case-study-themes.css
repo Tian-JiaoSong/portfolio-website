@@ -1,0 +1,59 @@
+/* CASE STUDY THEMES - linked after "case-study.css". Colors the frame border, tags, labels and dividers from one class on <body> */
+
+/* =========================
+   CASE STUDY COLOR THEMES
+   Link AFTER case-study.css.
+   Add one theme class to <body>, e.g.
+   <body class="case-study theme-orange">
+========================= */
+
+body.theme-red    { --t-border: #E8A5AB; --t-soft: #FDF1F2; --t-chip: #FADADD; --t-label: #A8646B; --t-line: #F4D3D6; }
+body.theme-orange { --t-border: #F0B98A; --t-soft: #FEF5EC; --t-chip: #FDE3CC; --t-label: #A8703F; --t-line: #F8DDC3; }
+body.theme-yellow { --t-border: #EBD47A; --t-soft: #FFFAE3; --t-chip: #FFF3C4; --t-label: #8F7A1E; --t-line: #F6E9B0; }
+body.theme-green  { --t-border: #A9D197; --t-soft: #F1F9EC; --t-chip: #DCEFD3; --t-label: #5C8A4C; --t-line: #CFE6C3; }
+body.theme-blue   { --t-border: #9DBFE6; --t-soft: #EFF5FC; --t-chip: #DCEAFA; --t-label: #4E77A8; --t-line: #C9DCF2; }
+
+/* Frame, hero and headings pick up the theme color */
+body[class*="theme-"] .cs-frame {
+    border-color: var(--t-border);
+}
+
+body[class*="theme-"] .cs-kicker,
+body[class*="theme-"] .cs-section .cs-sub,
+body[class*="theme-"] .cs-facts dt {
+    color: var(--t-label);
+}
+
+body[class*="theme-"] .cs-tags span {
+    border-color: var(--t-border);
+    background: var(--t-chip);
+}
+
+body[class*="theme-"] .cs-facts {
+    border-top-color: var(--t-line);
+    border-bottom-color: var(--t-line);
+}
+
+body[class*="theme-"] .cs-facts div {
+    border-left-color: var(--t-line);
+}
+
+body[class*="theme-"] .cs-figure img {
+    background: var(--t-soft);
+}
+
+body[class*="theme-"] .cs-embed {
+    border-color: var(--t-border);
+    background: var(--t-soft);
+}
+
+body[class*="theme-"] ul.cs-revisions li::before {
+    color: var(--t-border);
+}
+
+/* "Next project" card takes the NEXT project's color */
+.cs-next.next-red    { border-color: #E8A5AB; background: #FADADD; }
+.cs-next.next-orange { border-color: #F0B98A; background: #FDE3CC; }
+.cs-next.next-yellow { border-color: #EBD47A; background: #FFF3C4; }
+.cs-next.next-green  { border-color: #A9D197; background: #DCEFD3; }
+.cs-next.next-blue   { border-color: #9DBFE6; background: #DCEAFA; }

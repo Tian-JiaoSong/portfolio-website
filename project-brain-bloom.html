@@ -1,0 +1,375 @@
+<!-- UX Case Study: Brain Bloom Allowance Mobile App (screen) -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brain-Bloom: Allowance Mobile App | Tian-Jiao Song</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="case-study.css">
+    <link rel="stylesheet" href="case-study-themes.css">
+</head>
+
+<body class="case-study theme-blue">
+
+    <header class="top-header">
+        <a href="index.html" class="logo">PORTFOLIO</a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="index.html#work" class="nav-link active">Projects</a>
+            <a href="index.html#coursework" class="nav-link">Coursework</a>
+            <a href="about.html#contact" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <main class="cs-main">
+        <article class="cs-frame">
+
+            <!-- ===== HERO ===== -->
+            <a href="index.html#work" class="cs-back">← Back to all projects</a>
+
+            <p class="cs-kicker">05 / DubHacks Hackathon 2025</p>
+            <h1 class="cs-title">Brain-Bloom: Allowance Mobile App</h1>
+            <p class="cs-lede">
+                Kids in elementary and middle school often struggle to stay focused while studying, and parents want to build early saving habits without constant reminders. In a 24-hour hackathon, our team designed Brain-Bloom, an allowance app where kids earn money by completing math challenges matched to their skill level, while parents control the difficulty and frequency.
+            </p>
+
+            <div class="cs-tags">
+                <span>UI/UX</span>
+                <span>mobile app</span>
+                <span>education</span>
+                <span>allowance</span>
+            </div>
+
+            <dl class="cs-facts">
+                <div><dt>Role</dt><dd>UX/UI Designer</dd></div>
+                <div><dt>Timeline</dt><dd>1 day (24 hrs)</dd><dd>Oct 18. 25'-Oct 19. 25'</dd></div>
+                <div><dt>Team</dt><dd>Hackathon: 1 designer, 3 comp sci - Tian-Jiao Song, Brian Yu, Sydney Vo, Aaron Quashnock</dd></div>
+                <div><dt>Tools</dt><dd>[Figma, Flutter, Dart, Stripe, Gemini AI]</dd></div>
+            </dl>
+
+            <!-- DEVPOST (Alternative Website)-->
+            <a class="cs-link-card"
+            href="https://devpost.com/software/math-kids-682z9h"
+            target="_blank"
+            rel="noopener noreferrer">
+                <div class="cs-link-body">
+                    <p class="cs-link-label">🏆 Hackathon submission · DubHacks '25</p>
+                    <h3>Brain-Bloom on Devpost</h3>
+                    <p class="cs-link-text">Our 24-hour hackathon project: a gamified allowance app where kids earn tokens by solving AI-generated math problems, with parental controls for difficulty, quiz length, and curfew.</p>
+                    <div class="cs-link-tags">
+                        <span>Flutter</span>
+                        <span>Gemini</span>
+                        <span>Stripe</span>
+                        <span>Visa</span>
+                        <span>Figma</span>
+                    </div>
+                </div>
+                <span class="cs-link-cta">View on Devpost <b>↗</b></span>
+            </a>
+
+            <!-- Cover image. To use an intro video instead, swap this block for the
+                 <div class="cs-video"> embed from the SyncWell page. -->
+            <figure class="cs-figure cover cover-banner">
+                <img src="images/brain-bloom/dubhacks-hackathon-cover.png" alt="DubHacks Hackathon 2025 Cover">
+            </figure>
+
+            <nav class="cs-jump" aria-label="On this page">
+                <a href="#overview">Overview</a>
+                <a href="#observations">Observations</a>
+                <a href="#testing">Evaluation</a>
+                <a href="#navigation-flow">Navigation Flow</a>
+                <a href="#low-fidelity">Low-fidelity</a>
+                <a href="#high-fidelity">High-fidelity Prototype</a>
+                <a href="#limitations">Limitations &amp; Future Plan</a>
+                <a href="#reflection">Reflection</a>
+            </nav>
+
+            <!-- ===== OVERVIEW ===== -->
+            <section class="cs-section" id="overview">
+                <h2>Overview</h2>
+                <p class="cs-sub">The context, the problem, and the goal</p>
+
+                <div class="cs-three">
+                    <div class="cs-callout blue">
+                        <h3>The context</h3>
+                        <div>
+                            <p>Brain-Bloom started at DubHacks '25, a hackathon where our team of four had under 24 hours to design and build a working idea. We drew inspiration from the agency that allowances gave us as kids, which helped us build work discipline and learn to save for things we cared about.</p>
+                            <p>Math can be a difficult subject for young learners, and gamification, with rewards and progress, can make practice feel more engaging. We combined the two ideas: an allowance system that kids earn by learning.</p>
+                        </div>
+                    </div>
+                    <div class="cs-callout">
+                        <h3>The problem</h3>
+                        <div>
+                            <p>Children in elementary and middle school often feel distracted, unmotivated, or struggle to concentrate when studying certain subjects, such as math.</p>
+                            <p>Parents are looking for ways to maintain their children's attention spans while also introducing them to early financial saving habits, without turning allowance into a chore or a constant negotiation.</p>
+                        </div>
+                    </div>
+                    <div class="cs-callout purple">
+                        <h3>The goal</h3>
+                        <ul>
+                            <li>Motivate kids to practice math by connecting it to earning their allowance.</li>
+                            <li>Keep children engaged with rewards, levels, and streaks that show their progress.</li>
+                            <li>Introduce early saving habits through a simple digital allowance of tokens.</li>
+                            <li>Give parents full control over difficulty, quiz length, rewards, and screen-time limits.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>My contribution</h3>
+                <ul>
+                    <li><strong>[Designed]</strong> Brain Bloom's visual and feature designs as high-fidelity prototypes; allowing software dev teammates to code the mobile app with a solid structure.</li>
+                </ul>
+            </section>
+
+
+            <!-- ===== OBSERVATIONS ===== -->
+            <section class="cs-section" id="observations">
+                <h2>Observations</h2>
+                <p class="cs-sub">Turning research into direction</p>
+                
+                <h3>Problem statement</h3>
+                <p><strong>How might we</strong> help kids stay motivated to learn math while building early saving habits, with parents in control?</p>
+
+                <h3>Design solution</h3>
+                <p>Brain-Bloom is an innovative mobile app that reimagines how children earn and manage their allowances, turning everyday finances into an opportunity for learning and growth. At its core, Brain-Bloom is an allowance app that lets parents set up a digital allowance system for their kids. These can be earned through completing math challenges tailored to their skill level. Parents have full control over the difficulty and frequency of the tasks, as well as additional features through an extensive parental controls implementation.</p>
+                <p><strong><em>Key features include:</em></strong></p>
+                <ul class="cs-revisions">
+                    <li><strong>Parental Control feature:</strong>  Allows parents to customize the child’s experience, from adding amount of tokens tailored to each question category’s difficulty level, setting curfew times (limiting habits similar to teens doomscrolling on social media), setting required scores and number of questions on the quiz. There’s also security/double authenticator to ensure parents’ VISA account balance aren’t used or accessible to their kids.</li>
+
+                    <!-- Images -->
+                    <figure class="cs-figure cs-figure-wide">
+                        <img src="images/brain-bloom/brain-bloom-proposed-solution1.png" alt="Brain-Bloom proposed solution (1)">
+                    </figure>
+
+                    <li><strong>Flexible Question Problem Categories:</strong> Kids have the option to select different problem-sets that’s suitable for their age and grade; in addition to hints that’s provided for additional support and guidance to their learning.</li>
+
+                    <!-- Images -->
+                    <figure class="cs-figure cs-figure-wide">
+                        <img src="images/brain-bloom/brain-bloom-proposed-solution2.png" alt="Brain-Bloom proposed solution (2)">
+                    </figure>
+
+                    <li><strong>Streaks and Scoreboard Visualizations:</strong> Kids can access their recent performances through a streak chart that visualizes their weekly and monthly progress (e.g. how many questions they completed, stars that show encouragement for further learning).</li>
+                </ul>
+            </section>
+
+            <!-- ===== TESTING & EVALUATION ===== -->
+            <section class="cs-section" id="testing">
+                <h2>Evaluation</h2>
+                <p class="cs-sub">DubHacks Hackathon Judges (Insights)</p>
+
+                <h3>Judge Feedback</h3>
+
+                <div class="cs-quotes">
+
+                    <blockquote class="cs-quote">
+                        <p class="cs-quote-label">👨‍💻 Hackathon judge feedback</p>
+                        <p class="cs-quote-text">
+                            “I liked that you set a curfew time for children, it shows you’re not just thinking about the results and outcomes, but also the effects that gamification apps could potentially have on mental health.”
+                        </p>
+                        <footer class="cs-quote-source">
+                            <strong>Judge 2</strong>
+                            <span>DubHacks '25</span>
+                        </footer>
+                    </blockquote>
+
+                    <blockquote class="cs-quote">
+                        <p class="cs-quote-label">👨‍💻 Hackathon judge feedback</p>
+                        <p class="cs-quote-text">
+                            “I really like the holistic well-rounded features your team combined together, from Stripe’s payment intent API that accepts tokens for card payment and using Gemini to generate math problems. Great job!”
+                        </p>
+                        <footer class="cs-quote-source">
+                            <strong>Judge 3</strong>
+                            <span>DubHacks '25</span>
+                        </footer>
+                    </blockquote>
+                </div>
+
+            </section>
+
+
+            <!-- ===== NAVIGATION FLOW ===== -->
+            <section class="cs-section" id="navigation-flow">
+                <h2>Navigation Flow</h2>
+                <p class="cs-sub">How users move through the app</p>
+
+                <!-- CHILD's FLOW -->
+                <h3>Child flow</h3>
+                <p class="cs-flow">
+                    <span>Home</span> →
+                    <span>Math problems</span> →
+                    <span>Quiz summary</span> →
+                    <span>Streak history</span>
+                </p>
+
+                <ol class="cs-steps">
+                    <li><strong>Home:</strong> the child lands on a home screen showing their current tokens, level, and streak, and starts today's quiz from here.</li>
+                    <li><strong>Math problems:</strong> the child types in an answer to each question, or asks for a hint if they're stuck.</li>
+                    <li><strong>Quiz summary:</strong> after the last question, the child sees how many answers they got right and how many tries it took, along with the tokens they earned.</li>
+                    <li><strong>Streak history:</strong> the child can check how many days in a row they've completed a quiz, which encourages them to come back the next day.</li>
+                </ol>
+
+                <!-- PARENT'S FLOW -->
+                <h3>Parent flow</h3>
+                <p class="cs-flow">
+                    <span>Parental controls</span> →
+                    <span>Quiz settings</span> →
+                    <span>Curfew settings</span> →
+                    <span>Curfew lock</span>
+                </p>
+
+                <ol class="cs-steps">
+                    <li><strong>Parental controls:</strong> a parent opens the controls to customize their child's experience, including buying tokens by card payment.</li>
+                    <li><strong>Quiz settings:</strong> the parent sets the child's age range, the number of questions, and the percentage of correct answers needed to pass.</li>
+                    <li><strong>Curfew settings:</strong> the parent chooses a curfew time so their child doesn't stay up too late.</li>
+                    <li><strong>Curfew lock:</strong> when the curfew time arrives, the app locks automatically and the child can't continue until the lock ends.</li>
+                </ol>
+            </section>
+
+            <!-- ===== LOW-FIDELITY ===== -->
+            <section class="cs-section" id="low-fidelity">
+                <h2>Low-fidelity</h2>
+                <p class="cs-sub">Early structural screens</p>
+
+                <h3>Sketches</h3>
+                <figure class="cs-figure">
+                    <img src="images/brain-bloom/brain-bloom-wireframe-sketch.png" alt="Sketches of Brain-Bloom screens (1)">
+                </figure>
+                <figure class="cs-figure cs-figure-medium">
+                    <img src="images/brain-bloom/brain-bloom-wireframe-sketches2.png" alt="Sketches of Brain-Bloom screens (2)">
+                    <figcaption>Early sketches</figcaption>
+                </figure>
+
+            </section>
+
+            <!-- ===== HIGH-FIDELITY PROTOTYPE ===== -->
+            <section class="cs-section" id="high-fidelity">
+                <h2>High-fidelity Prototype</h2>
+                <p class="cs-sub">Final screens</p>
+
+                <figure class="cs-figure">
+                    <img src="images/brain-bloom/brain-bloom-highfidelity.png" alt="High-fidelity Cover">
+                    <figcaption>High-fidelity [Snapshot Cover]</figcaption>
+                </figure>
+
+                <h3>Try the prototype</h3>
+                <p>Click through the interactive prototype below. Tap the screen to explore each flow.</p>
+
+                <div class="cs-embed cs-embed-tall">
+                    <iframe
+                        src="https://embed.figma.com/proto/ynm5qr0RCP3NLRiIwWDaO8/DubsHack-2025?node-id=2-83&starting-point-node-id=2%3A83&scaling=scale-down&hide-ui=1&embed-host=share"
+                        title="Brain-Bloom interactive prototype"
+                        loading="lazy"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+                <div class="cs-center">
+                    <a class="cs-slides-link"
+                    href="https://www.figma.com/proto/ynm5qr0RCP3NLRiIwWDaO8/DubsHack-2025?node-id=2-83&starting-point-node-id=2%3A83"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                        Open prototype in Figma <b>↗</b>
+                    </a>
+                </div>
+            </section>
+
+            <!-- ===== LIMITATIONS & FUTURE PLAN ===== -->
+            <section class="cs-section" id="limitations">
+                <h2>Limitations &amp; Future Plan</h2>
+                <p class="cs-sub">What's missing and what comes next</p>
+
+                <h3>Limitations</h3>
+                <ul>
+                    <li><strong>Built in under 24 hours:</strong> the hackathon time limit left little room for in-depth user research, so the design is based on our own experience with allowances and the problem we defined, not on interviews with kids or parents.</li>
+                    <li><strong>Not tested with kids or parents:</strong> we haven't confirmed that the math challenges, rewards, and streaks actually keep children engaged, or that parents find the controls easy to use.</li>
+                    <li><strong>Saving goals weren't implemented:</strong> tokens can be earned, but kids can't yet save them toward a goal or turn them into spending money.</li>
+                    <li><strong>Focused on math only:</strong> the app currently covers one subject, and the quiz settings cover age range, question count, and passing score.</li>
+                </ul>
+
+                <h3>Future plan</h3>
+                <ul>
+                    <li><strong>Add savings goals:</strong> let kids save their tokens toward things they care about, which supports the early saving habits at the heart of the project.</li>
+                    <li><strong>Transfer funds to a prepaid card:</strong> let earned tokens become real money that kids can spend, with parent approval.</li>
+                    <li><strong>Test with families:</strong> run usability sessions with children and parents, then refine the quizzes, rewards, and parental controls from what we learn.</li>
+                    <li><strong>Expand beyond math:</strong> add more subjects so kids can earn their allowance across different areas of learning.</li>
+                </ul>
+            </section>
+
+            <!-- ===== REFLECTION ===== -->
+            <section class="cs-section" id="reflection">
+                <h2>Reflection | Learnings</h2>
+
+                <h3>What I learned</h3>
+                <ul>
+                    <li><strong>Designing under a tight deadline:</strong> as the creative designer of my team, I learned to brainstorm innovative ideas and build a Figma prototype within a hackathon time limit. It was my first time working under time constraints, and it taught me to decide quickly, focus on the core experience, and keep moving.</li>
+                    <li><strong>Collaborating across specialties:</strong> I worked with students from different technical backgrounds, including front-end and back-end development, full-stack, web programming, and congressional app challenges. Combining our ideas and skills showed me how to explain design decisions clearly so that developers can build them.</li>
+                    <li><strong>Quick ideation and implementation:</strong> this was the first hackathon for half of our team, so we all practiced turning an idea into something working quickly. Many of us were also new to Flutter, and it was our first time adding payments to an app, which showed us the basics of accepting payment from a user.</li>
+                    <li><strong>What I'd do differently:</strong> I would set aside a small part of the time to ask a few parents or kids for feedback on the idea, so the rewards, quizzes, and parental controls are shaped by real families and not only by our own experience with allowances.</li>
+                </ul>
+            </section>
+
+            <!-- ===== LAST PROJECT: LOOP BACK ===== -->
+            <a href="index.html#work" class="cs-next next-red">
+                <span>
+                    <small>That's all five case studies</small>
+                    <strong>Back to all projects</strong>
+                </span>
+                <b aria-hidden="true">→</b>
+            </a>
+
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Tian-Jiao Song.</p>
+        <p>This site is not affiliated with the University of Washington.</p>
+    </footer>
+
+    <!-- Color-code [Problem] and [Solution] captions -->
+    <script>
+        document.querySelectorAll(".cs-figure figcaption").forEach(function (cap) {
+            var text = cap.textContent;
+            if (text.includes("[Problem]")) {
+                cap.classList.add("cap-problem");
+            } else if (text.includes("[Solution]")) {
+                cap.classList.add("cap-solution");
+            }
+        });
+    </script>
+
+    <!-- Highlight the current section in the left-side navigation -->
+    <script>
+        (function () {
+            var links = document.querySelectorAll(".cs-jump a");
+            var targets = [];
+
+            links.forEach(function (link) {
+                var el = document.querySelector(link.getAttribute("href"));
+                if (el) targets.push({ link: link, el: el });
+            });
+
+            function update() {
+                var current = null;
+                targets.forEach(function (t) {
+                    if (t.el.getBoundingClientRect().top <= 140) current = t;
+                });
+                links.forEach(function (l) { l.classList.remove("active"); });
+                if (current) current.link.classList.add("active");
+            }
+
+            window.addEventListener("scroll", update, { passive: true });
+            window.addEventListener("load", update);
+        })();
+    </script>
+
+</body>
+</html>

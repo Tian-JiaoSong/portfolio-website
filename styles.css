@@ -1,0 +1,1411 @@
+/* =========================
+       1. BASIC STYLES
+    ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f0f0f2;
+    color: #3b2a1e;
+    font-family: "Inter", sans-serif;
+}
+
+/* =========================
+    2. MAIN PORTFOLIO CANVAS
+========================= */
+
+.hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    width: min(100%, 1350px);
+    min-height: 1050px;
+    margin: 0 auto 24px;
+    padding: 35px 6%;
+    background: #fcf8f5;
+    margin-bottom: 0;
+}
+
+/* =========================
+    3. HEADER AND DECORATION
+========================= */
+
+.logo {
+    position: relative;
+    z-index: 3;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+}
+
+/* Navigation section added */
+
+.top-header {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    width: min(100%, 1350px);
+    margin: 24px auto 0;
+    padding: 34px 6%;
+    background: #F0E6DC;
+    border-bottom: 3px solid #CDB9A6;
+}
+
+.logo {
+text-decoration: none;
+color: #3b2a1e;
+flex-shrink: 0;
+}
+
+.logo,
+.nav-link {
+    font-family: "Inter", sans-serif;
+}
+
+.main-nav {
+display: flex;
+align-items: center;
+justify-content: flex-end;
+gap: 25px;
+}
+
+.nav-link {
+position: relative;
+padding: 8px 0;
+color: #65584e;
+font-size: 18px;
+font-weight: 500;
+text-decoration: none;
+white-space: nowrap;
+transition: color 0.25s ease;
+}
+
+/* Sage-green hover */
+.nav-link:hover {
+color: #72966A;
+}
+
+/* Underline for the current section */
+
+.nav-link::after {
+content: "";
+position: absolute;
+left: -5px;
+bottom: 0;
+width: calc(100% + 10px);
+height: 3px;
+background: #8BA982;
+transform: scaleX(0);
+transform-origin: center;
+transition: transform 0.25s ease;
+}
+
+.nav-link.active::after {
+transform: scaleX(1);
+}
+
+
+.nav-link.active {
+color: #72966A;
+}
+
+
+.dots {
+    position: absolute;
+    top: 65px;
+    right: 7%;
+    width: 55px;
+    height: 65px;
+    background-image: radial-gradient(
+    #d6cec7 1.5px,
+    transparent 1.5px
+    );
+    background-size: 16px 16px;
+    opacity: 0.8;
+}
+
+/* =========================
+    4. INTRODUCTION
+========================= */
+
+.intro {
+    position: relative;
+    z-index: 3;
+    max-width: 780px;
+    margin-top: 95px;
+}
+
+/* Largest text: your name */
+.name-heading {
+    font-family: 'Poppins', sans-serif;
+    max-width: 850px;
+    color: #3b2a1e;
+    font-size: clamp(58px, 8vw, 100px);
+    font-weight: 600;
+    line-height: 0.98;
+    letter-spacing: -0.06em;
+    overflow-wrap: anywhere;
+}
+
+.name-period {
+    color: #9635ec;
+}
+
+/* Second largest: your career interests */
+.role-heading {
+    max-width: 700px;
+    margin-top: 24px;
+    color: #65584e;
+    font-size: clamp(23px, 3vw, 34px);
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: -0.03em;
+}
+
+/* Smallest: your university and major */
+.university-line {
+    display: block;
+    margin-top: 5px;
+    font-size: clamp(16px, 2vw, 21px);
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: 0;
+}
+
+.university-line a {
+color: #9635ec;
+text-decoration-color: #E9B8F5;
+text-decoration-thickness: 2px;
+text-underline-offset: 4px;
+transition: color 0.25s ease;
+}
+
+.university-line a:hover {
+color: #E9B8F5;
+}
+
+.description {
+    max-width: 700px;
+    margin-top: 25px;
+    color: #887d74;
+    font-family: "DM Mono", monospace;
+    font-size: clamp(13px, 1.5vw, 17px);
+    line-height: 1.8;
+}
+
+/* =========================
+    5. EDUCATION AND INTEREST TAGS
+========================= */
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 30px;
+}
+
+.tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 13px;
+    border: 2px solid;
+    border-radius: 999px;
+    box-shadow: 2px 3px 0 #3b2a1e;
+    font-family: "DM Mono", monospace;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.tag-green {
+    border-color: #b9dfa5;
+    background: #e9f4df;
+    color: #378f17;
+}
+
+.tag-purple {
+    border-color: #dfbaf3;
+    background: #f3e7fa;
+    color: #9635ec;
+}
+
+.tag-neutral {
+    border-color: #c7beb5;
+    background: #eeeae5;
+    color: #65584e;
+}
+
+/* =========================
+    6. ACTION BUTTONS
+========================= */
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 38px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    min-height: 66px;
+    padding: 17px 25px;
+    border: 2px solid #3b2a1e;
+    border-radius: 18px;
+    box-shadow: 3px 4px 0 #3b2a1e;
+    color: #3b2a1e;
+    font-size: 17px;
+    font-weight: 700;
+    text-decoration: none;
+    transition:
+    transform 0.2s,
+    box-shadow 0.2s,
+    background 0.2s;
+}
+
+.btn:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 1px 2px 0 #3b2a1e;
+}
+
+.btn-primary {
+    background-color: #E3EFFB;
+    color: #42658F;
+    border-color: #C5D9F0;
+}
+
+.btn-primary:hover {
+    background: #B8DDAA;
+    color: #35552D;
+    border-color: #A5CF95;
+}
+
+.btn-secondary {
+    background: #fcf8f5;
+}
+
+.btn-secondary:hover {
+    background: #eee4dc;
+}
+
+/* =========================
+    7. SOCIAL LINKS
+========================= */
+
+.socials {
+    display: flex;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.socials a {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border: 1px solid #d8cec2;
+    border-radius: 50%;
+    color: #49413a;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition:
+    background 0.2s,
+    color 0.2s,
+    transform 0.2s;
+}
+
+.socials a:hover {
+    transform: translateY(-3px);
+    background: #49413a;
+    color: #fffaf3;
+}
+
+/* =========================
+    8. PORTRAIT BACKGROUND
+========================= */
+
+.portrait-circle {
+    position: absolute;
+    z-index: 0;
+    top: 43%;
+    right: -8%;
+    width: 57%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: #efdbce;
+}
+
+.circle-caption {
+    position: absolute;
+    z-index: 1;
+    top: 42%;
+    right: 5%;
+    color: #b8a89b;
+    font-family: "DM Mono", monospace;
+    font-size: 9px;
+    letter-spacing: 3px;
+    transform: rotate(15deg);
+}
+
+/* =========================
+    9. YOUR PORTRAIT
+========================= */
+
+.portrait {
+    position: absolute;
+    z-index: 1;
+    right: 1%;
+    bottom: 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    width: 53%;
+    height: 51%;
+    pointer-events: none;
+}
+
+.portrait img {
+    width: 105%;
+    height: 105%;
+    object-fit: contain;
+    object-position: 70% center;
+    -webkit-mask-image: linear-gradient(
+    to bottom,
+    #000 72%,
+    transparent 100%
+    );
+    mask-image: linear-gradient(
+    to bottom,
+    #000 72%,
+    transparent 100%
+    );
+}
+
+/* Decorative background letter */
+.watermark {
+    position: absolute;
+    z-index: 0;
+    bottom: 4%;
+    left: -2%;
+    color: rgba(214, 202, 192, 0.18);
+    font-size: 300px;
+    font-weight: 800;
+    line-height: 1;
+    pointer-events: none;
+}
+
+/* =========================
+    10. MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 600px) {
+    .hero {
+    min-height: 1100px;
+    margin: 0 auto;
+    padding: 28px 7%;
+    }
+
+    .intro {
+    margin-top: 75px;
+    }
+
+    .name-heading {
+    font-size: clamp(48px, 11vw, 68px);
+    }
+
+    .role-heading {
+    margin-top: 20px;
+    font-size: 23px;
+    }
+
+    .university-line {
+    margin-top: 5px;
+    font-size: 16px;
+    }
+
+    .description {
+    max-width: 100%;
+    font-size: 13px;
+    }
+
+    .tags {
+    gap: 10px;
+    margin-top: 24px;
+    }
+
+    .tag {
+    padding: 9px 12px;
+    font-size: 11px;
+    }
+
+    .buttons {
+    gap: 14px;
+    margin-top: 28px;
+    }
+
+    .btn {
+    min-height: 54px;
+    padding: 13px 16px;
+    border-radius: 14px;
+    font-size: 14px;
+    }
+
+    .portrait-circle {
+    top: auto;
+    right: -12%;
+    bottom: 35px;
+    width: 85%;
+    }
+
+    .circle-caption {
+    top: auto;
+    right: 8%;
+    bottom: 390px;
+    font-size: 8px;
+    }
+
+    .portrait {
+    right: -2%;
+    bottom: 0;
+    width: 82%;
+    height: 40%;
+    }
+
+    .watermark {
+    bottom: 4%;
+    font-size: 220px;
+    }
+
+    .socials {
+    margin-top: 22px;
+    }
+
+    .top-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+    }
+
+    .main-nav {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 10px 18px;
+    }
+
+    .nav-link {
+    font-size: 12px;
+    }
+}
+
+/* Class of 2027 - Graduation Tag styling */
+.tag-graduation {
+    background-color: #E3EFFB;
+    color: #42658F;
+    border: 1px solid #C5D9F0;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.graduation-icon {
+    flex-shrink: 0;
+}
+
+/* Make all tag icons match the text */
+.tag svg,
+.graduation-icon {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    display: block;
+}
+
+
+/* Contact Information Cards (LinkedIn and Email) */
+
+/* Contact card layout */
+.contact-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 24px;
+    width: fit-content;
+    max-width: 100%;
+    align-items: stretch;
+}
+
+/* Rounded rectangle cards */
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex: 0 1 240px;
+    max-width: 260px;
+    padding: 20px 22px;
+
+    background-color: #FFFFFF;
+    border: 1px solid #E8E3DB;
+    border-radius: 18px;
+
+    color: #302D2A;
+    text-decoration: none;
+
+    transition:
+        background-color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+/* Larger icons */
+.contact-icon {
+width: 32px;
+height: 32px;
+flex-shrink: 0;
+}
+
+/* Official-style LinkedIn blue */
+.linkedin-icon {
+color: #0A66C2;
+}
+
+/* Email icon */
+.email-icon {
+color: #42658F;
+}
+
+/* Text grouping */
+.contact-text {
+display: flex;
+flex-direction: column;
+gap: 5px;
+min-width: 0;
+}
+
+/* Main label */
+.contact-title {
+font-size: 16px;
+font-weight: 600;
+line-height: 1.3;
+}
+
+/* Smaller supporting text */
+.contact-detail {
+font-size: 12px;
+color: #817D77;
+line-height: 1.5;
+overflow-wrap: anywhere;
+}
+
+/* Small arrow at the right */
+.contact-arrow {
+margin-left: auto;
+padding-left: 6px;
+color: #969089;
+font-size: 19px;
+transition: transform 0.25s ease;
+}
+
+/* Hover effect */
+.contact-card:hover {
+background-color: #F3F7FC;
+border-color: #C5D9F0;
+transform: translateY(-3px);
+box-shadow: 0 8px 20px rgba(48, 45, 42, 0.06);
+}
+
+.contact-card:hover .contact-arrow {
+transform: translate(2px, -2px);
+}
+
+/* Keyboard accessibility */
+.contact-card:focus-visible {
+outline: 2px solid #42658F;
+outline-offset: 4px;
+}
+
+/* Mobile layout */
+@media (max-width: 520px) {
+.contact-cards {
+    flex-direction: column;
+}
+
+.contact-card {
+    flex-basis: auto;
+    width: auto;
+}
+}
+
+
+/* Page sections for Navigation */
+.content-section {
+width: min(100%, 1350px);
+max-width: 1350px;
+margin: 24px auto;
+padding: 80px 6%;
+background: #fcf8f5;
+color: #3b2a1e;
+scroll-margin-top: 24px;
+}
+
+.content-section h2 {
+margin-bottom: 16px;
+font-size: 32px;
+}
+
+.content-section p {
+color: #887d74;
+line-height: 1.8;
+}
+
+#home,
+#about,
+#work,
+#coursework,
+#contact {
+scroll-margin-top: 24px;
+}
+
+
+/* Coursework section */
+.coursework-section {
+max-width: 1200px;
+margin: 24px auto;
+padding: 70px 6%;
+background: #FCF8F5;
+color: #3B2A1E;
+scroll-margin-top: 24px;
+}
+
+/* University heading */
+.university-heading {
+display: flex;
+align-items: center;
+gap: 22px;
+padding-bottom: 30px;
+margin-bottom: 38px;
+border-bottom: 1px solid #E4D8E9;
+
+display: flex;
+align-items: center;
+gap: 24px;
+}
+
+.uw-logo {
+width: 64px;
+height: 64px;
+object-fit: contain;
+}
+
+.university-eyebrow,
+.quarter-label {
+margin: 0 0 8px;
+color: #8467A5;
+font-family: "DM Mono", monospace;
+font-size: 15px;
+letter-spacing: 1.5px;
+}
+
+.university-heading h2 {
+margin: 0;
+color: #4B2E83;
+font-size: clamp(23px, 3vw, 34px);
+}
+
+.university-subtitle {
+margin: 8px 0 0;
+color: #827583;
+font-size: 14px;
+}
+
+/* Quarter headings */
+.quarter-block {
+margin-bottom: 48px;
+}
+
+.quarter-heading {
+display: flex;
+align-items: center;
+justify-content: space-between;
+flex-wrap: wrap;
+gap: 16px;
+margin-bottom: 22px;
+}
+
+.quarter-heading h3 {
+margin: 0;
+color: #704B96;
+font-size: 23px;
+}
+
+.honors-group {
+display: flex;
+align-items: center;
+flex-wrap: wrap;
+gap: 8px;
+}
+
+.honors-badge {
+display: inline-flex;
+align-items: center;
+padding: 9px 15px;
+border: 1px solid #D9C5ED;
+border-radius: 999px;
+background: #F0E7FA;
+color: #643B91;
+font-size: 15px;
+font-weight: 600;
+}
+
+.honors-year {
+color: #8467A5;
+font-size: 15px;
+}
+
+/* Course card layout */
+.course-grid {
+display: grid;
+grid-template-columns: repeat(2, minmax(0, 1fr));
+gap: 18px;
+}
+
+.course-card {
+min-width: 0;
+padding: 24px;
+border: 1px solid #E9DFE9;
+border-radius: 18px;
+background: #FFFFFF;
+transition: transform 0.2s ease,
+            box-shadow 0.2s ease;
+}
+
+.course-card:hover {
+transform: translateY(-4px);
+box-shadow: 0 10px 28px rgba(75, 46, 131, 0.08);
+}
+
+.course-number {
+margin: 0 0 10px;
+color: #8061A2;
+font-family: "DM Mono", monospace;
+font-size: 15px;
+letter-spacing: 1px;
+}
+
+.course-card h4 {
+margin: 0 0 12px;
+color: #3B2A45;
+font-size: 25px;
+line-height: 1.45;
+}
+
+.course-description {
+margin: 0 0 18px;
+color: #756A7D;
+font-size: 18px;
+line-height: 1.8;
+}
+
+/* Course category tags */
+.course-tags {
+display: flex;
+flex-wrap: wrap;
+gap: 8px;
+}
+
+.course-tag {
+padding: 6px 10px;
+border: 1px solid #E8DDF3;
+border-radius: 999px;
+background: #F1EAF8;
+color: #704B96;
+font-size: 15px;
+font-weight: 500;
+}
+
+/* Mobile layout */
+@media (max-width: 650px) {
+.coursework-section {
+    padding: 45px 6%;
+}
+
+.university-heading {
+    gap: 14px;
+}
+
+.uw-logo {
+    width: 58px;
+    height: 58px;
+}
+
+.course-grid {
+    grid-template-columns: 1fr;
+}
+
+.course-card {
+    padding: 20px;
+}
+
+.quarter-heading h3 {
+    font-size: 21px;
+}
+}
+
+.coursework-title {
+    text-align: center;
+    font-size: 72px !important;
+    font-weight: 700;
+    color: #4B2E83;
+    margin: 0 auto 20px;
+}
+
+/* Coursework Section - Dark Biege Background Heading */
+.coursework-header {
+    background-color: #E8DCC8;
+    padding: 36px 32px 20px;
+    border-radius: 20px 20px 0 0;
+    margin-bottom: 24px;
+}
+
+/* University Subheading text */
+.university-text {
+    padding-top: 50px;
+}
+
+.university-heading .uw-logo {
+    width: 110px !important;
+    height: 110px !important;
+    min-width: 110px;
+    max-width: none;
+    object-fit: contain;
+    flex-shrink: 0;
+    transform: translateY(25px);
+}
+
+/* Contact (Let's Connect) Section */
+
+/* Contact cards grouped inside one outline */
+.contact-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 760px;
+    margin-top: 28px;
+    padding: 20px;
+    border: 2px solid #D6C7B8;
+    border-radius: 22px;
+    background: #F8F1EB;
+}
+
+.contact-wrapper .contact-card {
+    width: 100%;
+    max-width: none;
+    flex: 1 1 auto;
+}
+
+.contact-icon-box {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    border-radius: 12px;
+}
+
+.contact-icon-box .contact-icon {
+    width: 24px;
+    height: 24px;
+}
+
+.linkedin-box {
+    background: #E3EFFB;
+    color: #0A66C2;
+}
+
+.email-box {
+    background: #E3EFFB;
+    color: #42658F;
+}
+
+.resume-box {
+    background: #F1EAF8;
+    color: #704B96;
+}
+
+
+/* ABOUT PAGE TEXT HIERARCHY */
+
+/* Small introductory label */
+.about-eyebrow {
+    margin-bottom: 22px;
+    color: #887d74;
+    font-family: "DM Mono", monospace;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+/* Main heading */
+.about-title {
+    margin: 0 0 30px;
+    color: #3b2a1e;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(42px, 5vw, 58px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.about-title span {
+    color: #9635ec;
+}
+
+/* Main biography paragraphs */
+.about-bio {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.about-bio p {
+    margin: 0;
+    color: #76685f;
+    font-size: 18px;
+    line-height: 1.85;
+}
+
+/* Contact information */
+.about-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 35px;
+}
+
+.about-contact p {
+    margin: 0;
+    color: #887d74;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.about-contact a {
+    color: #9635ec;
+    text-decoration-color: #E9B8F5;
+    text-underline-offset: 3px;
+}
+
+.about-container {
+    width: min(100%, 1350px);
+    max-width: 1350px;
+    margin: 0 auto 24px;
+    padding: 100px 6%;
+    background: #fcf8f5;
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.about-text h1 {
+    font-size: clamp(48px, 6vw, 76px);
+    line-height: 1.1;
+    margin-bottom: 24px;
+}
+
+.about-text h1 span {
+    color: #a044e9;
+}
+
+.about-text p {
+    color: #76685f;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.about-photo {
+    width: 100%;
+    max-width: 420px;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 24px;
+    display: block;
+}
+
+@media (max-width: 700px) {
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin: 55px auto;
+    }
+
+    .about-photo {
+        max-width: 360px;
+    }
+}
+
+/* About Me Page - text hierarchy sizing (body text) */
+.about-text .about-bio p {
+    font-size: clamp(17px, 1.6vw, 21px);
+    line-height: 1.8;
+}
+
+/* Footer */
+.site-footer {
+    width: min(100%, 1350px);
+    margin: 0 auto;
+    padding: 28px 6%;
+    background: #F0E6DC;
+    border-top: 3px solid #CDB9A6;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0;
+    color: #65584e;
+    font-family: "DM Mono", monospace;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.site-footer {
+    margin-top: auto;
+}
+
+/* Removes bottom margin from last section of each page */
+
+#coursework + .site-footer {
+    margin-top: 0;
+}
+
+.content-section:last-of-type {
+    margin-bottom: 0;
+}
+
+/* SECTIONS Background Color - Adjustments (Pale aesthetic purple) */
+/* Pale lavender sections */
+#work,
+#contact {
+    background: #F3ECF9;
+}
+
+/* Re-tint the contact box so it blends with the lavender */
+#contact .contact-wrapper {
+    background: #FAF6FD;
+    border-color: #D9C5ED;
+}
+
+#contact h2 {
+    color: #4B2E83;
+}
+
+#contact .contact-card:hover {
+    background-color: #F8F2FD;
+    border-color: #D9C5ED;
+}
+
+/* Intersecting the sections of "About Me" Page (no grey gaps in between) */
+
+#contact {
+    margin-top: 0;
+}
+
+#work {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+#coursework {
+    margin-top: 0;
+}
+
+.hero,
+.content-section,
+.about-container {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* PHOTO_AboutMe_Page (Background) - Contact info card background */
+#contact {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Photo on the right side, faded into the lavender */
+#contact::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 37%;
+    background: url("images/portfolio_aboutme_background.png") left 100% / cover no-repeat;
+    opacity: 0.58;
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 14%);
+    mask-image: linear-gradient(to right, transparent 0%, #000 14%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Keep the text and cards above the photo */
+#contact > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* On narrow screens, make it a faint full-width backdrop */
+@media (max-width: 900px) {
+    #contact::after {
+        width: 100%;
+        opacity: 0.15;
+        -webkit-mask-image: none;
+        mask-image: none;
+    }
+}
+
+/* =========================
+   PROJECTS: UX CASE STUDIES
+========================= */
+
+#work h2 {
+    color: #4B2E83;
+}
+
+.projects-intro {
+    margin-bottom: 36px;
+    font-family: "DM Mono", monospace;
+    font-size: 14px;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+}
+
+/* ---- Card base + color variables ---- */
+.project-card {
+    --bg: #FADADD;
+    --c1: #F4B6BC;
+    --c2: #E8A5AB;
+    --c3: #FFD9C7;
+
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    background: var(--bg);
+    border: 2px solid var(--c2);
+    border-radius: 20px;
+    color: #3b2a1e;
+    text-decoration: none;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-red    { --bg: #FADADD; --c1: #F4B6BC; --c2: #E8A5AB; --c3: #FFD2C2; }
+.card-orange { --bg: #FDE3CC; --c1: #F7C59A; --c2: #F0B98A; --c3: #FFE9A8; }
+.card-yellow { --bg: #FFF3C4; --c1: #F5E08A; --c2: #EBD47A; --c3: #D5EBB5; }
+.card-green  { --bg: #DCEFD3; --c1: #B5DDA3; --c2: #A9D197; --c3: #BFE6E0; }
+.card-blue   { --bg: #DCEAFA; --c1: #A9CBF0; --c2: #9DBFE6; --c3: #D9C9F2; }
+
+/* ---- Animated wavy gradient border ---- */
+.project-card::before {
+    content: "";
+    position: absolute;
+    inset: -5px;
+    z-index: -1;
+    border-radius: 25px;
+    background: linear-gradient(90deg, var(--c1), var(--c3), var(--c2), var(--c1));
+    background-size: 200% 100%;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    animation: borderWave 3s linear infinite;
+}
+
+@keyframes borderWave {
+    from { background-position: 0% 50%; }
+    to   { background-position: 200% 50%; }
+}
+
+.project-card:hover,
+.project-card:focus-visible {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(59, 42, 30, 0.14);
+    outline: none;
+}
+
+.project-card:hover::before,
+.project-card:focus-visible::before {
+    opacity: 1;
+}
+
+/* ---- Thumbnail ---- */
+.project-thumb {
+    overflow: hidden;
+    aspect-ratio: 16 / 10;
+    border-radius: 18px 18px 0 0;
+    background: rgba(255, 255, 255, 0.45);
+}
+
+.project-thumb img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.project-card:hover .project-thumb img {
+    transform: scale(1.05);
+}
+
+/* ---- Text content ---- */
+.project-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 10px;
+    padding: 20px 24px 24px;
+}
+
+.project-card .project-number {
+    margin: 0;
+    color: rgba(59, 42, 30, 0.6);
+    font-family: "DM Mono", monospace;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+}
+
+.project-card h3 {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+}
+
+.project-card .project-blurb {
+    margin: 0;
+    color: #65584e;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.project-tags span {
+    padding: 4px 11px;
+    border: 1px solid var(--c2);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.6);
+    font-family: "DM Mono", monospace;
+    font-size: 12px;
+}
+
+.project-cta {
+    margin-top: auto;
+    padding-top: 6px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.project-cta b {
+    display: inline-block;
+    transition: transform 0.25s ease;
+}
+
+.project-card:hover .project-cta b {
+    transform: translate(3px, -3px);
+}
+
+/* ---- Featured card: image left, text right ---- */
+.project-card.featured {
+    grid-column: 1 / -1;
+    flex-direction: row;
+}
+
+.project-card.featured .project-thumb {
+    flex: 0 0 50%;
+    aspect-ratio: auto;
+    min-height: 320px;
+    border-radius: 18px 0 0 18px;
+}
+
+.project-card.featured .project-body {
+    justify-content: center;
+    gap: 14px;
+    padding: 32px 36px;
+}
+
+.project-card.featured h3 {
+    font-size: 30px;
+}
+
+.project-card.featured .project-cta {
+    margin-top: 6px;
+}
+
+/* ---- Mobile ---- */
+@media (max-width: 760px) {
+    .project-grid {
+        grid-template-columns: 1fr;
+        gap: 26px;
+    }
+
+    .project-card.featured {
+        flex-direction: column;
+    }
+
+    .project-card.featured .project-thumb {
+        flex: none;
+        aspect-ratio: 16 / 10;
+        min-height: 0;
+        border-radius: 18px 18px 0 0;
+    }
+
+    .project-card.featured .project-body {
+        padding: 22px 24px 24px;
+    }
+
+    .project-card.featured h3 {
+        font-size: 24px;
+    }
+}
+
+/* ---- Respect reduced-motion settings ---- */
+@media (prefers-reduced-motion: reduce) {
+    .project-card,
+    .project-card::before,
+    .project-thumb img,
+    .project-cta b {
+        animation: none;
+        transition: none;
+    }
+}
